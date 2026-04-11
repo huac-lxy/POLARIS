@@ -35,10 +35,10 @@ logger = logging.getLogger(__name__)
 class OpenAIModel(BaseLLM):
     def __init__(self, model_name: str):
         super().__init__(model_name)
-        self.client = OpenAI(base_url="http://chatapi.littlewheat.com/v1",
-                 api_key="sk-Km2JQlXikM89HqcCHlj3NKVIF5ATecghBvAHQWPjCoK0ftbs")
-        self.async_client = AsyncOpenAI(base_url="http://chatapi.littlewheat.com/v1",
-                 api_key="sk-Km2JQlXikM89HqcCHlj3NKVIF5ATecghBvAHQWPjCoK0ftbs")
+        self.client = OpenAI(base_url="xx",
+                 api_key="xxx")
+        self.async_client = AsyncOpenAI(base_url="xxx",
+                 api_key="xxx")
     
     def invoke(self, prompt: str, system_prompt: str = None, return_cost: bool = False) -> CallResult:
         """Generates model output using OpenAI's API"""
@@ -169,8 +169,8 @@ class OpenRouterModel(BaseLLM):
     def __init__(self, model_name: str):
         super().__init__(model_name)
         # rewrite the client and async_client
-        self.client = OpenAI(api_key=os.environ["OPENROUTER_API_KEY"], base_url="https://openrouter.ai/api/v1")
-        self.async_client = AsyncOpenAI(api_key=os.environ["OPENROUTER_API_KEY"], base_url="https://openrouter.ai/api/v1")
+        self.client = OpenAI(api_key=os.environ["OPENROUTER_API_KEY"], base_url="xxx")
+        self.async_client = AsyncOpenAI(api_key=os.environ["OPENROUTER_API_KEY"], base_url="xxx")
     
     def invoke(self, prompt: str, system_prompt: str = None, return_cost: bool = False) -> CallResult:
         """Generates model output using OpenAI's API"""
@@ -319,8 +319,8 @@ class OpenAIModerationModel(BaseLLM):
 class DashScopeModel(BaseLLM):
     def __init__(self, model_name: str):
         super().__init__(model_name)
-        self.client = OpenAI(api_key=os.environ["DASHSCOPE_API_KEY"], base_url="https://dashscope.aliyuncs.com/compatible-mode/v1")
-        self.async_client = AsyncOpenAI(api_key=os.environ["DASHSCOPE_API_KEY"], base_url="https://dashscope.aliyuncs.com/compatible-mode/v1")
+        self.client = OpenAI(api_key=os.environ["DASHSCOPE_API_KEY"], base_url="xxx")
+        self.async_client = AsyncOpenAI(api_key=os.environ["DASHSCOPE_API_KEY"], base_url="xxx")
     
     def invoke(self, prompt: str, system_prompt: str = None, return_cost: bool = False) -> CallResult:
         """Generates model output using OpenAI's API"""

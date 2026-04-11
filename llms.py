@@ -23,13 +23,12 @@ class LLMClient:
 class OpenAILLMClient(LLMClient):
     def __init__(self, model_name: str):
         super().__init__(model_name)
-        self.client = openai.OpenAI(base_url="http://chatapi.littlewheat.com/v1",
-                 api_key="sk-Km2JQlXikM89HqcCHlj3NKVIF5ATecghBvAHQWPjCoK0ftbs")
-        # self.client = openai.OpenAI(base_url="https://api.zhizengzeng.com/v1",
-        #          api_key="sk-zk26d41a8a253bb46d952ef13827e9ac0fe67bffbbd98106")
+        self.client = openai.OpenAI(base_url="XXX",
+                 api_key="XXX")
+
         self.async_client = openai.AsyncOpenAI(
-            base_url="http://chatapi.littlewheat.com/v1",
-            api_key="sk-Km2JQlXikM89HqcCHlj3NKVIF5ATecghBvAHQWPjCoK0ftbs"
+            base_url="xxx",
+            api_key="xxx"
         )
     def invoke(self, prompt: str, system_prompt: str = None, **kwargs) -> str:
         max_retries = 5
@@ -107,30 +106,11 @@ class AnthropicLLMClient(LLMClient):
         logging.error("Max retries reached. Returning None.")
         return None
 
-
-'''class GeminiLLMClient(LLMClient):
-    def __init__(self, model_name: str):
-        super().__init__(model_name)
-        self.client = genai.Client(api_key="AIzaSyBQIEQ9QzTXMSfjpwPwkwpONQoAyRs20FA")
-
-    def invoke(self, prompt: str, system_prompt: str = None, **kwargs) -> str:
-        if system_prompt:
-            response = self.client.models.generate_content(
-                model=self.model_name, 
-                config=types.GenerateContentConfig(system_instruction=system_prompt),
-                contents=prompt)
-        else:
-            response = self.client.models.generate_content(
-                model=self.model_name, 
-                contents=prompt)
-        return response.text
-'''
-
 class GeminiLLMClient(LLMClient):
     def __init__(self, model_name: str):
         super().__init__(model_name)
-        self.client = openai.OpenAI(base_url="https://www.chataiapi.com/v1",
-                api_key="sk-6njorDW0JqHyaLR6O7Z4XDJDHzkBBMeLDrGTSomsRHgTdpa1")
+        self.client = openai.OpenAI(base_url="xxx",
+                api_key="xxx")
 
     def invoke(self, prompt: str, system_prompt: str = None, **kwargs) -> str:
         max_retries = 5
@@ -154,8 +134,8 @@ class GeminiLLMClient(LLMClient):
 class DeepseekLLMClient(LLMClient):
     def __init__(self, model_name: str):
         super().__init__(model_name)
-        self.client = openai.OpenAI(base_url="https://www.chataiapi.com/v1",
-                api_key="sk-TRl3MYUibbgfWeG6yiwhrXAN9mj6MFbiJRcqm8g57HbAd46d")
+        self.client = openai.OpenAI(base_url="xxx",
+                api_key="xxx")
 
     def invoke(self, prompt: str, system_prompt: str = None, **kwargs) -> str:
         max_retries = 5
