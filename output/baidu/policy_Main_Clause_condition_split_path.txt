@@ -1,0 +1,245 @@
+```json
+[
+    {
+        "Condition": []
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "abuses the image of heroes and martyrs"
+            ],
+            [
+                "denies their deeds and accomplishments"
+            ],
+            [
+                "beautifies and whitewashes acts of aggressive warfare"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "promotes cults"
+            ],
+            [
+                "promotes feudal superstitions"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "disturbs social order"
+            ],
+            [
+                "undermines social stability"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "incites criminal activity"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "to disturb social order"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "discloses others' private information"
+            ],
+            [
+                "infringes upon the reputation of others"
+            ],
+            [
+                "infringes upon the likeness of others"
+            ],
+            [
+                "infringes upon the privacy of others"
+            ],
+            [
+                "infringes upon the intellectual property of others"
+            ],
+            [
+                "infringes upon other legitimate rights and interests of others"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "as well as international peace"
+            ],
+            [
+                "stability"
+            ]
+        ]
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "including by personal attacks"
+            ],
+            [
+                "including by verbal abuse"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "of a cursing nature"
+            ],
+            [
+                "of a discriminatory nature"
+            ],
+            [
+                "of an indifferent to the dignity of life nature"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "including by intimidating"
+            ],
+            [
+                "including by threatening"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "directly"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "by using vulgar language"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "by publishing prejudiced remarks"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using this service"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "by reverse compiling"
+            ],
+            [
+                "by reverse engineering"
+            ],
+            [
+                "by any other means"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using this service"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "by any means"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "without Baidu's consent",
+                "a legitimate basis"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "uploading",
+                "posting",
+                "emailing",
+                "otherwise"
+            ],
+            [
+                "designed to interfere with the functionality of any computer software",
+                "designed to interfere with the functionality of any computer hardware",
+                "designed to interfere with the functionality of any telecommunications equipment",
+                "designed to destroy the functionality of any computer software",
+                "designed to destroy the functionality of any computer hardware",
+                "designed to destroy the functionality of any telecommunications equipment",
+                "designed to limit the functionality of any computer software",
+                "designed to limit the functionality of any computer hardware",
+                "designed to limit the functionality of any telecommunications equipment"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "illegally intruding into the servers of this service",
+                "tampering with the relevant code of this service"
+            ]
+        ]
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "obtaining output in a manner",
+                "engaging in conduct that may lead to such a situation"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "without Baidu's authorization",
+                "illegally"
+            ],
+            [
+                "externally providing the ERNIE Bot service using the ERNIE Bot service for commercial purposes"
+            ]
+        ]
+    }
+]
+```

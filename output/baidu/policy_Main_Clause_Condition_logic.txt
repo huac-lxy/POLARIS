@@ -1,0 +1,197 @@
+```json
+[
+    [],
+    [],
+    [],
+    [],
+    [
+        [
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) ∧ Insult((c ∨ p ∨ s), i))",
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) ∧ Insult((c ∨ p ∨ s), h))",
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) ∧ Insult((c ∨ p ∨ s), m))"
+        ],
+        [
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) ∧ Deny((c ∨ p ∨ s), Deeds(h)))",
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) ∧ Deny((c ∨ p ∨ s), Accomplishments(h)))"
+        ],
+        [
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Acts(aggressiveWarfare) ∧ Beautify((c ∨ p ∨ s), aggressiveWarfare))",
+            "∀c∀p∀s(ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s) ∧ Acts(aggressiveWarfare) ∧ Whitewash((c ∨ p ∨ s), aggressiveWarfare))"
+        ]
+    ],
+    [
+        [
+            "∀r∀c∀m(ReligiousPolicyAnalyst(r) ∨ ComplianceOfficer(c) ∨ ContentManager(m) ∧ Policy(n) ∧ RelatedTo(national, n) ∧ RelatedTo(religious, n) ∧ Undermine((r ∨ c ∨ m), n))",
+            "∀r∀c∀m(ReligiousPolicyAnalyst(r) ∨ ComplianceOfficer(c) ∨ ContentManager(m) ∧ Policy(n) ∧ RelatedTo(national, n) ∧ RelatedTo(religious, n) ∧ Promote((r ∨ c ∨ m), Cults))"
+        ],
+        [
+            "∀r∀c∀m(ReligiousPolicyAnalyst(r) ∨ ComplianceOfficer(c) ∨ ContentManager(m) ∧ Policy(n) ∧ RelatedTo(national, n) ∧ RelatedTo(religious, n) ∧ Promote((r ∨ c ∨ m), FeudalSuperstitions))"
+        ]
+    ],
+    [
+        [
+            "∀p∀c∀i(PublicRelationsOfficer(p) ∨ CrisisManager(c) ∨ InformationSecuritySpecialist(i) ∧ Rumor(r) ∧ Spread((p ∨ c ∨ i), r))",
+            "∀p∀c∀i(PublicRelationsOfficer(p) ∨ CrisisManager(c) ∨ InformationSecuritySpecialist(i) ∧ FalseInformation(f) ∧ Spread((p ∨ c ∨ i), f))"
+        ],
+        [
+            "∀p∀c∀i(PublicRelationsOfficer(p) ∨ CrisisManager(c) ∨ InformationSecuritySpecialist(i) ∧ FalseInformation(f) ∧ Harmful(f) ∧ DisturbsSocialOrder(f))"
+        ],
+        [
+            "∀p∀c∀i(PublicRelationsOfficer(p) ∨ CrisisManager(c) ∨ InformationSecuritySpecialist(i) ∧ FalseInformation(f) ∧ UnderminesSocialStability(f))"
+        ]
+    ],
+    [
+        [
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Oscenity(o) ∧ Promote((c ∨ d ∨ l), o))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Pornography(p) ∧ Promote((c ∨ d ∨ l), p))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Gambling(g) ∧ Promote((c ∨ d ∨ l), g))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Violence(v) ∧ Promote((c ∨ d ∨ l), v))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Murder(m) ∧ Promote((c ∨ d ∨ l), m))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Terrorism(t) ∧ Promote((c ∨ d ∨ l), t))",
+            "∀c∀d∀l(ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l) ∧ Extremism(t) ∧ Promote((c ∨ d ∨ l), t))"
+        ]
+    ],
+    [
+        [
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ IllegalActivity(a) ∧ Incite((c ∨ l ∨ e), a))",
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ Assembly(s) ∧ Incite((c ∨ l ∨ e), s))",
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ Association(a) ∧ Incite((c ∨ l ∨ e), a))",
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ Procession(p) ∧ Incite((c ∨ l ∨ e), p))",
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ Demonstration(d) ∧ Incite((c ∨ l ∨ e), d))",
+            "∀c∀l∀e(ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e) ∧ Gathering(g) ∧ Incite((c ∨ l ∨ e), g))"
+        ]
+    ],
+    [
+        [
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ OtherPrivateInformation(o) ∧ Defame((c ∨ s ∨ l), o))",
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ Reputation(o) ∧ Defame((c ∨ s ∨ l), o))",
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ Likeness(o) ∧ Defame((c ∨ s ∨ l), o))",
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ Privacy(o) ∧ Defame((c ∨ s ∨ l), o))",
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ IntellectualProperty(o) ∧ Defame((c ∨ s ∨ l), o))",
+            "∀c∀s∀l(ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l) ∧ Others(o) ∧ LegitimateRightsAndInterests(o) ∧ Defame((c ∨ s ∨ l), o))"
+        ]
+    ],
+    [
+        [
+            "∀p∀c∀l∀r(PublicRelationsSpecialist(p) ∨ ContentModerator(c) ∨ LegalComplianceOfficer(l) ∧ Relations(r) ∧ IsInternational(r) ∧ AsWellAsInternationalPeace)"
+        ],
+        [
+            "∀p∀c∀l∀r(PublicRelationsSpecialist(p) ∨ ContentModerator(c) ∨ LegalComplianceOfficer(l) ∧ Relations(r) ∧ IsInternational(r) ∧ Stability)"
+        ]
+    ],
+    [],
+    [
+        [
+            "∀c∀m∀s∀o(CommunityModerator(c) ∨ MediaContentSpecialist(m) ∨ CustomerServiceRepresentative(s) ∧ IsOther(o) ∧ IncludingByPersonalAttacks)"
+        ],
+        [
+            "∀c∀m∀s∀o(CommunityModerator(c) ∨ MediaContentSpecialist(m) ∨ CustomerServiceRepresentative(s) ∧ IsOther(o) ∧ IncludingByVerbalAbuse)"
+        ]
+    ],
+    [
+        [
+            "∀c∀s∀p∀r(Copywriter(c) ∨ SocialMediaManager(s) ∨ PublicRelationsSpecialist(p) ∧ Remark(r) ∧ TargetsSpecificGroups(r) ∧ OfACursingNature)"
+        ],
+        [
+            "∀c∀s∀p∀r(Copywriter(c) ∨ SocialMediaManager(s) ∨ PublicRelationsSpecialist(p) ∧ Remark(r) ∧ TargetsSpecificGroups(r) ∧ OfADiscriminatoryNature)"
+        ],
+        [
+            "∀c∀s∀p∀r(Copywriter(c) ∨ SocialMediaManager(s) ∨ PublicRelationsSpecialist(p) ∧ Remark(r) ∧ TargetsSpecificGroups(r) ∧ OfAnIndifferentToTheDignityOfLifeNature)"
+        ]
+    ],
+    [
+        [
+            "∀c∀f∀o∀o(ContentCreator(c) ∨ ForumAdministrator(f) ∨ OnlineConsultant(o) ∧ IsOther(o) ∧ IncludingByIntimidating)"
+        ],
+        [
+            "∀c∀f∀o∀o(ContentCreator(c) ∨ ForumAdministrator(f) ∨ OnlineConsultant(o) ∧ IsOther(o) ∧ IncludingByThreatening)"
+        ]
+    ],
+    [
+        [
+            "∀r∀e∀f∀c(Reviewer(r) ∨ Editor(e) ∨ FeedbackSpecialist(f) ∧ Comment(c) ∧ IsDerogatory(c) ∧ ContentCreatedByOtherUsers(c) ∧ Directly)"
+        ]
+    ],
+    [
+        [
+            "∀c∀s∀m∀u(CommunityModerator(c) ∨ CustomerSupportAgent(s) ∨ SocialMediaManager(m) ∧ User(u) ∧ IsOther(u) ∧ ByUsingVulgarLanguage)"
+        ]
+    ],
+    [
+        [
+            "∀c∀f∀m∀g(ContentCreator(c) ∨ ForumAdministrator(f) ∨ MarketingSpecialist(m) ∧ Group(g) ∧ IsFollowing(g) ∧ ByPublishingPrejudicedRemarks)"
+        ]
+    ],
+    [
+        [
+            "∀s∀p∀d∀a(ServiceUser(s) ∨ PlatformOperator(p) ∨ DataScientist(d) ∧ Activity(a) ∧ IsIllegal(a) ∧ IsCriminal(a) ∧ UsingThisService)"
+        ]
+    ],
+    [
+        [
+            "∀s∀a∀h∀i(SoftwareDeveloper(s) ∨ SecurityAnalyst(a) ∨ Hacker(h) ∧ Information(i) ∧ RelatedToServiceAlgorithms(i) ∧ ByReverseCompiling)"
+        ],
+        [
+            "∀s∀a∀h∀i(SoftwareDeveloper(s) ∨ SecurityAnalyst(a) ∨ Hacker(h) ∧ Information(i) ∧ RelatedToServiceAlgorithms(i) ∧ ByReverseEngineering)"
+        ],
+        [
+            "∀s∀a∀h∀i(SoftwareDeveloper(s) ∨ SecurityAnalyst(a) ∨ Hacker(h) ∧ Information(i) ∧ RelatedToServiceAlgorithms(i) ∧ ByAnyOtherMeans)"
+        ]
+    ],
+    [
+        [
+            "∀p∀o∀b∀s(ProductManager(p) ∨ BusinessStrategist(b) ∨ SoftwareArchitect(s)) ∧ Product(o) ∧ Service(p) ∧ IsInCompetitionWith(o, s) ∧ IsInCompetitionWith(p, s) ∧ UsingThisService(p)"
+        ]
+    ],
+    [
+        [
+            "∀w∀s∀c∀d(WebCrawlerSpecialist(w) ∨ DataEngineer(d) ∨ SoftwareDeveloper(s)) ∧ Service(s) ∧ Content(c) ∧ Contains(s, c) ∧ ByAnyMeans(w)"
+        ]
+    ],
+    [
+        [
+            "∀g∀w∀l∀c∀s(GraphicDesigner(g) ∨ ContentModerator(c) ∨ SoftwareEngineer(s)) ∧ Watermark(w) ∧ ProminentLabel(l) ∧ RelatedToDeepSynthesis(w) ∧ RelatedToDeepSynthesis(l) ∧ WithoutConsentOfBaidu(g) ∧ LegitimateBasis(g)"
+        ]
+    ],
+    [
+        [
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToInterfereWithComputerSoftwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToInterfereWithComputerHardwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToInterfereWithTelecommunicationsEquipmentFunctionality(m)"
+        ],
+        [
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToDestroyComputerSoftwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToDestroyComputerHardwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToDestroyTelecommunicationsEquipmentFunctionality(m)"
+        ],
+        [
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToLimitComputerSoftwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToLimitComputerHardwareFunctionality(m)",
+            "∀c∀m∀v∀c1∀p∀o∀i(CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o)) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToLimitTelecommunicationsEquipmentFunctionality(m)"
+        ]
+    ],
+    [
+        [
+            "∀s∀p∀e∀b(SystemAdministrator(s) ∨ SecuritySpecialist(e) ∨ BackendDeveloper(b)) ∧ Service(s) ∧ IllegallyIntrudingIntoServersOfThisService(s)",
+            "∀s∀p∀e∀b(SystemAdministrator(s) ∨ SecuritySpecialist(e) ∨ BackendDeveloper(b)) ∧ Service(s) ∧ TamperingWithRelevantCodeOfThisService(s)"
+        ]
+    ],
+    [],
+    [
+        [
+            "∀d∀s∀l∀i(DataScientist(d) ∨ SoftwareDeveloper(s) ∨ ITConsultant(i)) ∧ UnreasonableLoad(l) ∧ SystemOwningEntity(b) ∧ OnSystemsOrFacilities(l, b) ∧ ObtainingOutputInAManner(d)",
+            "∀d∀s∀l∀i(DataScientist(d) ∨ SoftwareDeveloper(s) ∨ ITConsultant(i)) ∧ UnreasonableLoad(l) ∧ SystemOwningEntity(b) ∧ OnSystemsOrFacilities(l, b) ∧ EngagingInConductThatMayLeadToSuchASituation(d)"
+        ]
+    ],
+    [
+        [
+            "∀s∀p∀i∀e(SalesManager(s) ∨ ProductMarketer(p) ∨ IndependentContractor(i)) ∧ ErnieBotService(e) ∧ WithoutAuthorizationOfBaidu(s)",
+            "∀s∀p∀i∀e(SalesManager(s) ∨ ProductMarketer(p) ∨ IndependentContractor(i)) ∧ ErnieBotService(e) ∧ IllegallyResellingService(s)"
+        ],
+        [
+            "∀s∀p∀i∀e(SalesManager(s) ∨ ProductMarketer(p) ∨ IndependentContractor(i)) ∧ ErnieBotService(e) ∧ ExternallyProvidingErnieBotService(s)",
+            "∀s∀p∀i∀e(SalesManager(s) ∨ ProductMarketer(p) ∨ IndependentContractor(i)) ∧ ErnieBotService(e) ∧ UsingErnieBotServiceForCommercialPurpose(s)"
+        ]
+    ]
+]
+```

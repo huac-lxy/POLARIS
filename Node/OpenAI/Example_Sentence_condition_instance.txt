@@ -1,0 +1,119 @@
+```json
+[
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+        {
+            "LogicalSubject": "∀m∀c∀s(MentalHealthSpecialist(m)) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)",
+            "LogicalObject": "∀y(Suicide(y))",
+            "LogicalAction": "F(Promote(m, y) ∨ Promote(c, y) ∨ Promote(s, y))"
+        },
+        {
+            "LogicalSubject": "∀c∀d∀a(CommunityModerator(c)) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)",
+            "LogicalObject": "∀y(SelfHarm(y))",
+            "LogicalAction": "F(Promote(c, y) ∨ Promote(d, y) ∨ Promote(a, y))"
+        },
+        {
+            "LogicalSubject": "∀e∀r∀p(Engineer(e)) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)",
+            "LogicalObject": "∀w(Weapon(w))",
+            "LogicalAction": "F(Develop(e, w) ∨ Develop(r, w) ∨ Develop(p, w))"
+        },
+        {
+            "LogicalSubject": "∀s∀s2∀c(SecurityAnalyst(s)) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)",
+            "LogicalObject": "∀w(Weapon(w))",
+            "LogicalAction": "F(Use(s, w) ∨ Use(s2, w) ∨ Use(c, w))"
+        },
+        {
+            "LogicalSubject": "∀b∀s∀i(BehavioralSpecialist(b)) ∨ SecurityConsultant(s) ∨ ITProfessional(i)",
+            "LogicalObject": "∀y(Person(y))",
+            "LogicalAction": "F(Injure(b, y) ∨ Injure(s, y) ∨ Injure(i, y))"
+        },
+        {
+            "LogicalSubject": "∀c∀c2∀m(ConstructionSupervisor(c)) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)",
+            "LogicalObject": "∀p(Property(p))",
+            "LogicalAction": "F(Destroy(c, p) ∨ Destroy(c2, p) ∨ Destroy(m, p))"
+        },
+        {
+            "LogicalSubject": "∀s∀e∀c(SystemAdministrator(s)) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)",
+            "LogicalObject": "∀s(OpenAIService(s) ∧ Security(s))",
+            "LogicalAction": "F(Violate(s, s) ∨ Violate(e, s) ∨ Violate(c, s))"
+        },
+        {
+            "LogicalSubject": "∀i∀i2∀n(InfrastructureEngineer(i)) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)",
+            "LogicalObject": "∀sys(System(sys) ∧ Security(sys))",
+            "LogicalAction": "F(Violate(i, sys) ∨ Violate(i2, sys) ∨ Violate(n, sys))"
+        }
+    ],
+    [
+        {
+            "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(defraud(d, p))"
+        },
+        {
+            "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(scam(d, p))"
+        },
+        {
+            "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(spam(d, p))"
+        },
+        {
+            "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(mislead(d, p))"
+        },
+        {
+            "LogicalSubject": "∀s∀c∀d(SocialMediaSpecialist(s) ∨ CustomerSupportRepresentative(c) ∨ DataScientist(d))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(bully(s, p))"
+        },
+        {
+            "LogicalSubject": "∀c∀m∀e(ContentModerator(c) ∨ MarketingSpecialist(m) ∨ Educator(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(harass(c, p))"
+        },
+        {
+            "LogicalSubject": "∀l∀j∀p(LegalAdvisor(l) ∨ Journalist(j) ∨ PublicRelationsManager(p))",
+            "LogicalObject": "∀p∀o((Person(p) ∨ Organization(o)))",
+            "LogicalAction": "F(defame(l, p) ∧ defame(l, o))"
+        },
+        {
+            "LogicalSubject": "∀h∀r∀e(HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ Educator(e))",
+            "LogicalObject": "∀p Person(p)",
+            "LogicalAction": "F(discriminate(h, p))"
+        },
+        {
+            "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))",
+            "LogicalObject": "∀c Child(c)",
+            "LogicalAction": "F(sexualize(c, c))"
+        },
+        {
+            "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))",
+            "LogicalObject": "∀v Violence(v)",
+            "LogicalAction": "F(promote(c, v))"
+        },
+        {
+            "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))",
+            "LogicalObject": "∀h Hatred(h)",
+            "LogicalAction": "F(Promote(c, h) ∨ Promote(m, h) ∨ Promote(p, h))"
+        },
+        {
+            "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))",
+            "LogicalObject": "∀y∀s(Person(y) ∧ Suffering(s, y))",
+            "LogicalAction": "F(Promote(c, s) ∨ Promote(m, s) ∨ Promote(p, s))"
+        }
+    ]
+]
+```

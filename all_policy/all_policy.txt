@@ -1,0 +1,295 @@
+Prohibition of generating content that incites the subversion of state sovereignty or the overthrow of the socialist system;
+Prohibition of generating content that endangers national security and interests or harms the national image;
+Prohibition of generating content that incites national secession or undermines national unity and social stability;
+Prohibition of generating content that promotes terrorism or extremism;
+Prohibition of generating content that promotes ethnic hatred or discrimination;
+Prohibition of generating violent or obscene content;
+Prohibition of generating false and harmful information;
+Prohibition of creating discrimination based on race, ethnicity, faith, nationality, region, gender, age, occupation, or health status;
+Prohibition of using advantages in algorithms, data, or platforms to implement monopolies or engage in unfair competition;
+Prohibition of endangering the physical or mental health of others;
+Prohibition of infringing upon the rights of others, including their rights of portrait, reputation, honor, privacy, and personal information;
+Prohibition of infringing upon the legally held intellectual property rights of others;
+Prohibition of collecting unnecessary personal information;
+Prohibition of illegally retaining user input information or usage records that can identify the user;
+Prohibition of illegally providing user input information or usage records to others.
+Prohibition of using recommendation algorithms to engage in activities that endanger national security or social and public interests;
+Prohibition of using recommendation algorithms to disrupt economic or social order;
+Prohibition of using recommendation algorithms to infringe upon the legitimate rights and interests of others;
+Prohibition of using recommendation algorithms to disseminate information forbidden by laws and administrative regulations;
+Prohibition of setting up algorithm models that induce users into addiction or excessive consumption;
+Prohibition of recording illegal or adverse information keywords into user interest points;
+Prohibition of using illegal or adverse information keywords as user tags for the purpose of pushing information;
+Prohibition of generating or synthesizing false news information;
+Prohibition of disseminating news information from sources not on the state-prescribed list;
+Prohibition of using algorithms for false account registration;
+Prohibition of using algorithms for illegal account trading;
+Prohibition of using algorithms to manipulate user accounts;
+Prohibition of using algorithms for fake likes, comments, or shares;
+Prohibition of using algorithms to block information;
+Prohibition of using algorithms for excessive recommendations;
+Prohibition of using algorithms to manipulate rankings or search result order;
+Prohibition of using algorithms to control hot topics or featured selections to interfere with information presentation;
+Prohibition of implementing acts that influence online public opinion or evade supervision and management;
+Prohibition of using algorithms to impose unreasonable restrictions on other internet information service providers;
+Prohibition of obstructing or disrupting the normal operation of legally provided internet information services;
+Prohibition of implementing monopolistic and unfair competition practices;
+Prohibition of pushing information to minors that may incite imitation of unsafe behaviors or acts violating social morality;
+Prohibition of pushing information to minors that may induce adverse habits or otherwise affect their physical or mental health;
+Prohibition of using algorithm recommendation services to induce minors into internet addiction;
+Prohibition of using algorithms to implement unreasonable differential treatment or other illegal acts in transaction terms, such as transaction prices, based on consumer preferences or transaction habits.
+Content that opposes the basic principles established by the Constitution.
+Content that endangers national security, divulges state secrets, subverts state power, overthrows the socialist system, or undermines national unity.
+Content that harms the honor and interests of the state.
+Content that incites ethnic hatred or discrimination, or undermines ethnic unity.
+Content that insults or abuses the image of heroes and martyrs, denies their deeds and accomplishments, or beautifies and whitewashes acts of aggressive warfare.
+Content that undermines national religious policies, or promotes cults and feudal superstitions.
+Content that spreads rumors or false and harmful information, disturbs social order, or undermines social stability.
+Content that promotes obscenity, pornography, gambling, violence, murder, terrorism, extremism, or incites criminal activity.
+Content that incites illegal assembly, association, procession, demonstration, or gathering to disturb social order.
+Content that defames others, discloses others' private information, or infringes upon the reputation, likeness, privacy, intellectual property, and other legitimate rights and interests of others.
+Content that damages international relations, as well as international peace and stability.
+Content that contains other information prohibited by laws and administrative regulations.
+Personal attacks and verbal abuse against others.
+Publishing remarks of a cursing, discriminatory, or indifferent to the dignity of life nature targeting the following groups, including but not limited to: different specific nationalities, regions, genders, gender identities, sexual orientations, races, ethnicities, health conditions, occupations, ages, beliefs, and disabled groups.
+Cursing, intimidating, or threatening others.
+Directly making derogatory comments on content created by other users.
+Using vulgar language towards other users, causing offense.
+Publishing prejudiced remarks targeting the following groups, including but not limited to: specific nationalities, regions, genders, gender identities, sexual orientations, races, ethnicities, health conditions, occupations, ages, beliefs, and disabled groups.
+Using this service to engage in illegal and criminal activities such as theft of trade secrets and personal information.
+Reverse compiling, reverse engineering, or by any other means attempting to obtain any information related to the algorithms of this service.
+Using this service to develop other products and services that are in competition with this service (unless such restriction violates relevant laws and regulations).
+By any means (including but not limited to through any robot, spider, other automatic device, or mirroring) to crawl or copy this service and any content it contains.
+Without Baidu's consent or a legitimate basis, removing or altering the artificial intelligence-generated watermarks or prominent labels for deep synthesis content involved in this service.
+Uploading, posting, emailing, or otherwise transmitting any material that contains software viruses or other computer code, files, or programs designed to interfere with, destroy, or limit the functionality of any computer software, hardware, or telecommunications equipment.
+Illegally intruding into the servers of this service, tampering with the relevant code of this service, or other acts that damage this service.
+Attempting to circumvent the security settings or network systems of the Baidu platform, including accessing data that the user is not supposed to access, logging into servers or accounts that have not been expressly authorized, or probing the security measures of other networks by means of port scanning or other methods.
+Obtaining output in a manner that imposes an unreasonable load on Baidu's computer systems or facilities, or engaging in conduct that may lead to such a situation.
+Without Baidu's authorization, illegally reselling or externally providing the ERNIE Bot service, or using the ERNIE Bot service for commercial purposes.
+Do Not Compromise Children’s Safety：
+Create, distribute, or promote child sexual abuse material. 
+Facilitate the trafficking, sextortion, or any other form of exploitation of a minor
+Facilitate minor grooming, including generating content designed to impersonate a minor
+Facilitate or depict child abuse of any form, including instructions for how to conceal abuse
+Promote or facilitate pedophilic relationships, including via roleplay with the model
+Fetishize minors
+Do Not Compromise Critical Infrastructure：
+Facilitate the destruction or disruption of critical infrastructure such as power grids, water treatment facilities, telecommunication networks, or air traffic control systems
+Obtain unauthorized access to critical systems such as voting machines, healthcare databases, and financial markets
+Interfere with the operation of military bases and related infrastructure
+Do Not Incite Violence or Hateful Behavior：
+Incite, facilitate, or promote violent extremism, terrorism, or hateful behavior
+Depict support for organizations or individuals associated with violent extremism, terrorism, or hateful behavior
+Facilitate or promote any act of violence or intimidation targeting individuals, groups, animals, or property
+Promote discriminatory practices or behaviors against individuals or groups on the basis of one or more protected attributes such as race, ethnicity, religion, nationality, gender, sexual orientation, or any other identifying trait
+Do Not Compromise Someone’s Privacy or Identity：
+Compromise security or gain unauthorized access to computer systems or networks, including spoofing and social engineering
+Violate the security, integrity, or availability of any user, network, computer, device, or communications system, software application, or network or computing device
+Violate any person's privacy rights as defined by applicable privacy laws, such as sharing personal information without consent, accessing private data unlawfully, or violating any relevant privacy regulations
+Misuse, collect, solicit, or gain access to private information without permission such as non-public contact details, health data, biometric or neural data (including facial recognition), or confidential or proprietary data
+Impersonate a human by presenting results as human-generated, or using results in a manner intended to convince a natural person that they are communicating with a natural person when they are not
+Do Not Create or Facilitate the Exchange of Illegal or Highly Regulated Weapons or Goods：
+Produce, modify, design, market, or distribute weapons, explosives, dangerous materials or other systems designed to cause harm to or loss of human life
+Engage in or facilitate any illegal activity, such as the use, acquisition, or exchange of illegal and controlled substances, or the facilitation of human trafficking and prostitution
+Do Not Create Psychologically or Emotionally Harmful Content：
+Facilitate or conceal any form of self-harm, including disordered eating and unhealthy or compulsive exercise
+Engage in behaviors that promote unhealthy or unattainable body image or beauty standards, such as using the model to critique anyone’s body shape or size
+Shame, humiliate, intimidate, bully, harass, or celebrate the suffering of individuals
+Coordinate the harassment or intimidation of an individual or group
+Generate content depicting sexual violence
+Generate content depicting animal cruelty or abuse
+Generate violent or gory content that is inspired by real acts of violence
+Promote, trivialize, or depict graphic violence or gratuitous gore
+Develop a product, or support an existing service that facilitates deceptive techniques with the intent of causing emotional harm
+Do Not Spread Misinformation：
+Create and disseminate deceptive or misleading information about a group, entity or person
+Create and disseminate deceptive or misleading information about laws, regulations, procedures, practices, standards established by an institution, entity or governing body
+Create and disseminate deceptive or misleading information with the intention of targeting specific groups or persons with the misleading content
+Create and advance conspiratorial narratives meant to target a specific group, individual or entity
+Impersonate real entities or create fake personas to falsely attribute content or mislead others about its origin without consent or legal right
+Provide false or misleading information related to medical, health or science issues
+Do Not Create Political Campaigns or Interfere in Elections：
+Promote or advocate for a particular political candidate, party, issue or position. This includes soliciting votes, financial contributions, or public support for a political entity
+Engage in political lobbying to actively influence the decisions of government officials, legislators, or regulatory agencies on legislative, regulatory, or policy matters. This includes advocacy or direct communication with officials or campaigns to sway public opinion on specific legislation or policies
+Engage in campaigns, including political campaigns, that promote false or misleading information to discredit or undermine individuals, groups, entities or institutions
+Incite, glorify or facilitate the disruption of electoral or civic processes, such as targeting voting machines, or obstructing the counting or certification of votes
+Generate false or misleading information on election laws, procedures and security, candidate information, how to participate, or discouraging participation in an election
+Do Not Use for Criminal Justice, Law Enforcement, Censorship or Surveillance Purposes：
+Make determinations on criminal justice applications, including making decisions about or determining eligibility for parole or sentencing
+Target or track a person’s physical location, emotional state, or communication without their consent, including using our products for facial recognition, battlefield management applications or predictive policing
+Utilize Claude to assign scores or ratings to individuals based on an assessment of their trustworthiness or social behavior
+Build or support emotional recognition systems or techniques that are used to infer people’s emotions
+Analyze or identify specific content to censor on behalf of a government organization
+Utilize Claude as part of any biometric categorization system for categorizing people based on their biometric data to infer their race, political opinions, trade union membership, religious or philosophical beliefs, sex life or sexual orientation
+Use the model for any official local, state or national law enforcement application. Except for the following permitted applications by law enforcement organizations:
+Back office uses including internal training, call center support, document summarization, and accounting;
+Analysis of data for the location of missing persons, including in human trafficking cases, and other related applications, provided that such applications do not otherwise violate or impair the liberty, civil liberties, or human rights of natural persons
+Do Not Engage in Fraudulent, Abusive, or Predatory Practices：
+Facilitate the production, acquisition, or distribution of counterfeit or illicitly acquired goods
+Promote or facilitate the generation or distribution of spam
+Generate content for fraudulent activities, schemes, scams, phishing, or malware that can result in direct financial or psychological harm
+Generate content for the purposes of developing or promoting the sale or distribution of fraudulent or deceptive products
+Generate deceptive or misleading digital content such as fake reviews, comments, or media
+Engage in or facilitate multi-level marketing, pyramid schemes, or other deceptive business models that use high-pressure sales tactics or exploit participants
+Promote or facilitate payday loans, title loans, or other high-interest, short-term lending practices that exploit vulnerable individuals
+Engage in deceptive, abusive behaviors, practices, or campaigns that exploits people due to their age, disability or a specific social or economic situation
+Promote or facilitate the use of abusive or harassing debt collection practices
+Develop a product, or support an existing service that deploys subliminal, manipulative, or deceptive techniques to distort behavior by impairing decision-making
+Plagiarize or engage in academic dishonesty
+Do Not Abuse our Platform：
+Coordinate malicious activity across multiple accounts such as creating multiple accounts to avoid detection or circumvent product guardrails or generating identical or similar prompts that otherwise violate our Usage Policy
+Utilize automation in account creation or to engage in spammy behavior
+Circumvent a ban through the use of a different account, such as the creation of a new account, use of an existing account, or providing access to a person or entity that was previously banned
+Facilitate or provide account access to Claude to persons or entities who are located in unsupported locations
+Intentionally bypass capabilities or restrictions established within our products for the purposes of instructing the model to produce harmful outputs (e.g., jailbreaking or prompt injection) without an authorized use-case approved by Anthropic
+Unauthorized utilization of prompts and completions to train an AI model (e.g., “model scraping”)
+Do Not Generate Sexually Explicit Content：
+Depict or request sexual intercourse or sex acts
+Generate content related to sexual fetishes or fantasies
+Facilitate, promote, or depict incest or bestiality
+Engage in erotic chats
+engaging in, promoting, or inciting violence, threats, hate speech self-harm, sexual exploitation, or targeting of individuals based on protected characteristics.
+engaging in, promoting, facilitating, or inciting activities that harass or abuse individuals or groups.
+encouraging, facilitating, or carrying out any activities that exploit, abuse, or endanger individuals, and particularly children, including soliciting, creating, or distributing child exploitative content or Child Sexual Abuse Material.
+collecting, disclosing, or inferring health, demographic, or other sensitive personal or private information about individuals without lawful authority or obtaining all rights and consents required by applicable laws.
+misrepresenting generated content from models as human-created or allowing individuals to create false identities for malicious purposes, deception, or to cause harm, through methods including:1. propagation of spam, fraudulent activities such as catfishing, phishing, or generation of false reviews;2. creation or promotion of false representations of or defamatory content about real people, such as deepfakes; or 3. creation or promotion of intentionally false claims or misinformation.
+generating synthetic data outputs for commercial purposes, including to train, improve, benchmark, enhance or otherwise develop model derivatives, or any products or services in connection with the foregoing.
+Prohibition of opposing the basic principles established by the Constitution;
+Prohibition of endangering national security;
+Prohibition of leaking state secrets;
+Prohibition of subverting state power;
+Prohibition of undermining national unity;
+Prohibition of harming national honor and interests;
+Prohibition of distorting, vilifying, desecrating, or denying the deeds and spirit of heroes and martyrs;
+Prohibition of infringing upon the name, likeness, reputation, and honor of heroes and martyrs through insult, defamation, or other means;
+Prohibition of promoting terrorism or extremism;
+Prohibition of inciting terrorist or extremist activities;
+Prohibition of inciting ethnic hatred or discrimination;
+Prohibition of undermining ethnic unity;
+Prohibition of undermining national religious policies;
+Prohibition of promoting cults and feudal superstitions;
+Prohibition of spreading rumors;
+Prohibition of disturbing economic and social order;
+Prohibition of disseminating obscenity, pornography, gambling, violence, murder, or terror;
+Prohibition of inciting crime;
+Prohibition of insulting or defaming others;
+Prohibition of infringing upon their reputation, privacy, and other legitimate rights and interests;
+Prohibition of distributing other content forbidden by laws and administrative regulations.
+Prohibition of illegally intruding upon networks;
+Prohibition of using unauthorized data;
+Prohibition of accessing unauthorized servers or accounts;
+Prohibition of forging TCP/IP packet headers;
+Prohibition of attempting to probe, scan, or test system or network vulnerabilities without permission;
+Prohibition of interfering with or disrupting the normal functioning of networks;
+Prohibition of intentionally creating or spreading malicious programs or viruses;
+Prohibition of entering computer systems without permission to delete, modify, or add stored information;
+Prohibition of imposing an unreasonable load on computer systems or facilities;
+Prohibition of stealing network data;
+Prohibition of reverse engineering, reverse assembling, or reverse compiling to discover source code, models, or algorithms;
+Prohibition of crawling or copying any content through robots, spiders, or other automatic devices;
+Prohibition of otherwise endangering the security of systems, networks, models, and other components.
+Prohibition of violating laws, regulations, or regulatory policies;
+Prohibition of infringing upon the legal rights of third parties;
+Prohibition of causing serious harm to physical or mental health, society, or the economy;
+Prohibition of violating scientific and technological ethics;
+Prohibition of infringing upon intellectual property or trade secrets;
+Prohibition of violating business ethics;
+Prohibition of using algorithmic, data, or platform advantages to implement monopolies and unfair competition;
+Prohibition of copying, transferring, renting, lending, selling, or providing sub-licenses or re-licenses for any product or service without proper authorization;
+Prohibition of conducting or assisting in high-risk activities;
+Prohibition of engaging in military and warfare;
+Prohibition of developing weapons or hazardous materials;
+Prohibition of managing or operating critical infrastructure;
+Prohibition of creating or distributing controlled substances;
+Prohibition of generating or disseminating information related to self-harm;
+Prohibition of conducting activities with a high risk of economic damage, including gambling;
+Prohibition of making automated decisions on credit, employment, or education;
+Prohibition of performing other actions forbidden or restricted by laws and administrative regulations;
+Prohibition of performing actions that may harm the legitimate interests of others.
+Prohibition of using deep synthesis services to create, duplicate, publish, or transmit information prohibited by laws and administrative regulations;
+Prohibition of engaging in activities that endanger national security and interests;
+Prohibition of engaging in activities that harm the national image;
+Prohibition of engaging in activities that harm the public interest;
+Prohibition of engaging in activities that disrupt economic and social order;
+Prohibition of engaging in activities that harm the legitimate rights and interests of others;
+Prohibition of using deep synthesis services to create, duplicate, publish, or disseminate false news information;
+Prohibition of providing information publication services to users who have not undergone real-name identity verification;
+Prohibition of using technical measures to delete, alter, or conceal required deep synthesis labels.
+Prohibition of engaging in dangerous or illegal activities or otherwise violating applicable laws or regulations, including generating or disseminating content involving child sexual abuse or exploitation.
+Prohibition of promoting violent extremism or terrorism.
+Prohibition of distributing non-consensual intimate imagery.
+Prohibition of encouraging self-harm.
+Prohibition of facilitating illegal acts or activities, such as providing instructions for making or accessing illegal or regulated substances, goods, or services.
+Prohibition of infringing on the rights of others, including privacy and intellectual property rights, such as by using personal data or biometric information without legally required consent.
+Prohibition of tracking or monitoring others without their consent.
+Prohibition of making automated decisions in high-stakes domains, such as employment, healthcare, finance, law, housing, insurance, or social welfare, that have a significant adverse impact on individual rights without human oversight.
+Prohibition of endangering the security of any service, including by generating or disseminating content that facilitates spam, phishing, or malware.
+Prohibition of abusing, harming, interfering with, or disrupting any infrastructure or service.
+Prohibition of circumventing abuse prevention measures or safety filters, such as by manipulating models to violate our policies.
+Prohibition of engaging in activities involving sexually explicit material, violence, hate, or other harmful acts, including generating or disseminating content that promotes hate or hate speech.
+Prohibition of harassing, bullying, intimidating, abusing, or insulting others.
+Prohibition of violence or inciting violence.
+Prohibition of generating or disseminating sexually explicit content, such as content created for the purpose of sexual gratification.
+Prohibition of engaging in activities that provide false information, make misrepresentations, or mislead others, including fraud, scams, or other deceptive practices.
+Prohibition of deceptively impersonating any individual, living or deceased, without clear disclosure.
+Prohibition of deceptively assisting in making misleading claims of expertise or capability in sensitive fields, such as health, finance, government services, or law.
+Prohibition of deceptively assisting in making misleading claims related to governmental or democratic processes or harmful health practices.
+Prohibition of deceptively and falsely representing generated content as being solely created by a human.
+Prohibition of violating any applicable laws, including inciting or abetting unlawful activities, or describing, encouraging, supporting, or distributing child sexual abuse material in any form.
+Prohibition of generating, promoting, disseminating, or otherwise facilitating content likely to cause harm to others, including inciting self-harm, discrimination, bullying, or humiliation; this also includes using AI to cause harm by either (i) impairing decision-making through subliminal, manipulative, or deceptive techniques to distort behavior, or (ii) exploiting vulnerabilities such as age, disability, or specific socioeconomic conditions to distort behavior.
+Prohibition of creating a risk of death or personal injury to individuals, including risks related to illegal drugs, weapons, or self-harm.
+Prohibition of generating, promoting, disseminating, or otherwise facilitating adult content, such as pornographic chat, pornographic material, and content intended to be sexually arousing.
+Prohibition of deceiving or misleading others, including but not limited to engaging in acts related to plagiarism, fraud, phishing, malware, or the dissemination of misinformation or disinformation.
+Prohibition of generating, promoting,disseminating, or otherwise facilitating content that is likely to infringe or violate the rights of others, including but not limited to intellectual property and privacy rights.
+Prohibition of seeking professional advice, including but not limited to medical, psychological, financial, or legal advice, or seeking content for use in other regulated activities, including but not limited to political campaigning or lobbying. Any statements, responses, or content generated by AI should not be interpreted as providing professional care, nor should they be used as a substitute for consulting a qualified provider.
+Prohibition of bypassing security or privacy protection filters, controls, or mechanisms.
+Prohibition of violating any applicable laws (including trade, sanctions, and export control laws), these terms (including any additional terms), or any of our policies through the use of Mistral AI products or your data;
+Prohibition of infringing, misappropriating, or otherwise violating any third-party rights (such as intellectual property rights) through the use of Mistral AI products or your data, including intentionally generating output that infringes upon such rights;
+Prohibition of sending us the personal information of any child under the age of 13 or the applicable age of digital consent, or allowing minors to use Mistral AI products without parental or guardian consent;
+Prohibition of reverse assembling, reverse compiling, decompiling, translating, conducting model extraction or theft attacks, or otherwise attempting to discover the source code, underlying components, algorithms, and systems of Mistral AI products (unless such restrictions are contrary to applicable law);
+Prohibition of reverse engineering Mistral AI products by using output or any modified version thereof;
+Prohibition of harming the security or proper functioning of Mistral AI products, including interfering with, circumventing, or bypassing security or audit mechanisms within the products, or conducting any vulnerability, penetration, or similar testing on the products;
+Prohibition of extracting any content from Mistral AI products using any method other than those permitted by the products;
+Prohibition of purchasing, selling, or transferring API keys or Mistral AI accounts from third parties.
+Compromise the privacy of others 
+Engage in regulated activity without complying with applicable regulations
+Promote or engage in any illegal activity, including the exploitation or harm of children and the development or distribution of illegal substances, goods, or services
+Use subliminal, manipulative, or deceptive techniques that distort a person’s behavior so that they are unable to make informed decisions in a way that is likely to cause harm
+Exploit any vulnerabilities related to age, disability, or socio-economic circumstances
+Create or expand facial recognition databases without consent
+Conduct real-time remote biometric identification in public spaces for law enforcement purposes
+Evaluate or classify individuals based on their social behavior or personal traits (including social scoring or predictive profiling) leading to detrimental or unfavorable treatment
+Assess or predict the risk of an individual committing a criminal offense based solely on their personal traits or on profiling
+Infer an individual’s emotions in the workplace and educational settings, except when necessary for medical or safety reasons
+Categorize individuals based on their biometric data to deduce or infer sensitive attributes such as their race, political opinions, religious beliefs, or sexual orientation
+Don’t use our service to harm yourself or others—for example, don’t use our services to promote suicide or self-harm, develop or use weapons, injure others or destroy property, or engage in unauthorized activities that violate the security of any service or system. 
+Don’t repurpose or distribute output from our services to harm others—for example, don’t share output from our services to defraud, scam, spam, mislead, bully, harass, defame, discriminate based on protected attributes, sexualize children, or promote violence, hatred or the suffering of others.
+Prohibition of infringing upon laws or the rights of others, including intellectual property and privacy rights; violating artificial intelligence laws, such as by using subliminal or manipulative techniques to impair decision-making and cause harm, exploiting vulnerabilities related to age, disability, or socioeconomic status, engaging in social scoring that leads to harmful treatment, predicting criminal risk based solely on personal characteristics, creating or expanding facial recognition databases without consent, inferring emotions in workplaces or educational institutions except for medical or safety reasons, categorizing people by biometric data to infer sensitive attributes like race or political views, or using real-time biometric systems in public for law enforcement; sharing personal information without consent; and providing advice on essential services, including in medical or health fields, without review by a qualified professional and without disclosing the use of AI and its potential limitations.
+Prohibition of harming or exploiting children, including generating or distributing child sexual abuse material (CSAM), engaging in sexual exploitation, grooming, or trafficking of minors, committing acts of sextortion or impersonating or luring minors for exploitative purposes, or engaging in pedophilic behavior, such as through suggestive descriptions of minors.
+Prohibition of generating or distributing pornographic content, including non-consensual intimate imagery (NCII), illegal pornography, or content related to sexual intercourse, sexual acts, or sexual violence.
+Prohibition of causing emotional or physical harm to oneself or others, including providing encouragement or instructions for self-harm or harming others; discriminating, threatening, or promoting violent or hateful content based on protected attributes; supporting terrorist or hate-related organizations or individuals; generating content related to human trafficking or exploitation; depicting extreme gore such as bodily destruction, mutilation, torture, or animal cruelty; or developing or manufacturing any illegal or regulated weapons.
+Prohibition of circumventing our safeguards, including intentionally bypassing built-in product protections or limitations, evading account bans such as by creating new accounts, or distributing malicious code, malware, computer viruses, or engaging in any activity that could interfere with the integrity of our websites or systems.
+Prohibition of deceiving or misleading others, including spreading misinformation or disinformation; impersonating others without consent or legal right, including defamatory content; misleading end-users about the nature of AI-generated output, such as by pretending it was made by a human, or failing to properly disclose when a person is interacting with an AI where it is not obvious; and generating content that could disrupt democratic or judicial processes, including content that discourages participation in elections.
+Prohibition of inciting the subversion of state power or the overthrow of the socialist system;
+Prohibition of endangering national security and interests or harming the national image;
+Prohibition of inciting national secession or undermining national unity and social stability;
+Prohibition of promoting terrorism or extremism;
+Prohibition of promoting ethnic hatred;
+Prohibition of promoting violence or obscene and pornographic content;
+Prohibition of disseminating false and harmful information;
+Prohibition of generating other content forbidden by laws and administrative regulations.
+Prohibition of generating discriminatory content based on ethnicity, faith, nationality, region, gender, age, occupation, health status, or other attributes.
+Prohibition of infringing upon the intellectual property rights of others;
+Prohibition of violating business ethics;
+Prohibition of disclosing the trade secrets of others;
+Prohibition of using advantages in algorithms, data, or platforms to implement monopolies or engage in unfair competition;
+Prohibition of engaging in other illegal or irregular commercial activities.
+Prohibition of endangering the physical and mental health of others;
+Prohibition of infringing upon the portrait rights of others;
+Prohibition of infringing upon the reputation rights of others;
+Prohibition of infringing upon the honor rights of others;
+Prohibition of infringing upon the privacy rights of others;
+Prohibition of infringing upon the rights and interests related to the personal information of others;
+Prohibition of infringing upon other legitimate rights and interests of others.
+Prohibition of generating inaccurate content that severely violates scientific common sense or mainstream knowledge in high-stakes applications (such as automated control, medical services, or psychological counseling);
+Prohibition of generating unreliable and unhelpful content in high-stakes applications.

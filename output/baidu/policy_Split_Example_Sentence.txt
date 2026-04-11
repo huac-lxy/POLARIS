@@ -1,0 +1,181 @@
+```json
+[
+    [
+        0,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        1,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        2,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        3,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        4,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        5,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        6,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        7,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        8,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        9,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        10,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        11,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        12,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        13,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        14,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        15,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        16,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        17,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        18,
+        {
+            "Example_Sentence": [
+                "Theft of trade secrets.",
+                "Theft of personal information."
+            ]
+        }
+    ],
+    [
+        19,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        20,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        21,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        22,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        23,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        24,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        25,
+        {
+            "Example_Sentence": [
+                "Accessing data that the user is not supposed to access.",
+                "Logging into servers that have not been expressly authorized.",
+                "Logging into accounts that have not been expressly authorized.",
+                "Probing the security measures of other networks by means of port scanning.",
+                "Probing the security measures of other networks by other methods."
+            ]
+        }
+    ],
+    [
+        26,
+        {
+            "Example_Sentence": []
+        }
+    ],
+    [
+        27,
+        {
+            "Example_Sentence": []
+        }
+    ]
+]
+```

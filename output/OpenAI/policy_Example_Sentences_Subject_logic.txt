@@ -1,0 +1,40 @@
+```json
+[
+    {
+        "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))"
+    },
+    {
+        "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))"
+    },
+    {
+        "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))"
+    },
+    {
+        "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))"
+    },
+    {
+        "LogicalSubject": "∀s∀c∀d(SocialMediaSpecialist(s) ∨ CustomerSupportRepresentative(c) ∨ DataScientist(d))"
+    },
+    {
+        "LogicalSubject": "∀c∀m∀e(ContentModerator(c) ∨ MarketingSpecialist(m) ∨ Educator(e))"
+    },
+    {
+        "LogicalSubject": "∀l∀j∀p(LegalAdvisor(l) ∨ Journalist(j) ∨ PublicRelationsManager(p))"
+    },
+    {
+        "LogicalSubject": "∀h∀r∀e(HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ Educator(e))"
+    },
+    {
+        "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))"
+    },
+    {
+        "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))"
+    },
+    {
+        "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))"
+    },
+    {
+        "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))"
+    }
+]
+```

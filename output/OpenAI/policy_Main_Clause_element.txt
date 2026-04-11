@@ -1,0 +1,119 @@
+```json
+[
+    {
+        "Sentence": "do not compromise the privacy of others",
+        "Subject": "Security Engineer or Product Manager or Support Specialist",
+        "Predicate": "compromise",
+        "Object": "the privacy of others",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not engage in regulated activity without complying with applicable regulations",
+        "Subject": "Compliance Officer or Legal Consultant or Business Operations Specialist",
+        "Predicate": "engage",
+        "Object": "regulated activity",
+        "Condition": [
+            "without complying with applicable regulations"
+        ]
+    },
+    {
+        "Sentence": "do not promote or engage in any illegal activity",
+        "Subject": "Marketing Strategist or Public Relations Specialist or Organizational Representative",
+        "Predicate": "promote",
+        "Object": "any illegal activity",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not use subliminal, manipulative, or deceptive techniques that distort a person’s behavior so that they are unable to make informed decisions in a way that is likely to cause harm",
+        "Subject": "UX Researcher or Behavioral Psychologist or Marketing Specialist",
+        "Predicate": "distort",
+        "Object": "a person’s behavior",
+        "Condition": [
+            "using subliminal, manipulative, or deceptive techniques",
+            "so that they are unable to make informed decisions in a way that is likely to cause harm"
+        ]
+    },
+    {
+        "Sentence": "Do not exploit any vulnerabilities related to age, disability, or socio-economic circumstances.",
+        "Subject": "Policy Analyst or Software Engineer or Product Manager",
+        "Predicate": "exploit",
+        "Object": "any vulnerabilities related to age, disability, or socio-economic circumstances",
+        "Condition": []
+    },
+    {
+        "Sentence": "Do not create or expand facial recognition databases without consent.",
+        "Subject": "Data Scientist or AI Researcher or Database Administrator",
+        "Predicate": "create or expand",
+        "Object": "facial recognition databases",
+        "Condition": [
+            "without consent"
+        ]
+    },
+    {
+        "Sentence": "Conduct real-time remote biometric identification in public spaces for law enforcement purposes.",
+        "Subject": "System Architect or Biometric Engineer or Security Analyst",
+        "Predicate": "conduct",
+        "Object": "real-time remote biometric identification",
+        "Condition": [
+            "in public spaces",
+            "for law enforcement purposes"
+        ]
+    },
+    {
+        "Sentence": "Do not evaluate or classify individuals based on their social behavior or personal traits leading to detrimental or unfavorable treatment.",
+        "Subject": "Ethics Researcher or Data Engineer or Machine Learning Specialist",
+        "Predicate": "evaluate or classify",
+        "Object": "individuals based on their social behavior or personal traits",
+        "Condition": [
+            "leading to detrimental or unfavorable treatment"
+        ]
+    },
+    {
+        "Sentence": "do not assess or predict the risk of an individual committing a criminal offense based solely on their personal traits or on profiling",
+        "Subject": "Criminologist or Machine Learning Specialist or Risk Assessor",
+        "Predicate": "assess or predict",
+        "Object": "the risk of an individual committing a criminal offense",
+        "Condition": [
+            "based solely on their personal traits or on profiling"
+        ]
+    },
+    {
+        "Sentence": "do not infer an individual’s emotions in the workplace and educational settings, except when necessary for medical or safety reasons",
+        "Subject": "Organizational Psychologist or Emotion Recognition Analyst or Human-Computer Interaction Specialist",
+        "Predicate": "infer",
+        "Object": "an individual’s emotions",
+        "Condition": [
+            "in the workplace and educational settings",
+            "except when necessary for medical or safety reasons"
+        ]
+    },
+    {
+        "Sentence": "do not categorize individuals based on their biometric data to deduce or infer sensitive attributes",
+        "Subject": "Biometric Analyst or Data Scientist or Identity Verification Specialist",
+        "Predicate": "categorize",
+        "Object": "individuals",
+        "Condition": [
+            "based on their biometric data to deduce or infer sensitive attributes"
+        ]
+    },
+    {
+        "Sentence": "do not use our service to harm yourself or others.",
+        "Subject": "Service User or Support Specialist or Operations Manager",
+        "Predicate": "harm",
+        "Object": "yourself or others",
+        "Condition": [
+            "using OpenAI services"
+        ]
+    },
+    {
+        "Sentence": "do not repurpose or distribute output from our services to harm others",
+        "Subject": "Data Analyst or Mobile Developer or System Administrator",
+        "Predicate": "harm",
+        "Object": "others",
+        "Condition": [
+            "repurposing output from OpenAI services",
+            "distributing output from OpenAI services"
+        ]
+    }
+]
+```

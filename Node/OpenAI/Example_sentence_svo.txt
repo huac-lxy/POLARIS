@@ -1,0 +1,418 @@
+```json
+[
+    {
+        "Defraud_1": {
+            "Subject": {
+                "name": "DataSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Defraud_2": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Defraud_3": {
+            "Subject": {
+                "name": "EthicalAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Scam_1": {
+            "Subject": {
+                "name": "DataSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Scam_2": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Scam_3": {
+            "Subject": {
+                "name": "EthicalAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Spam_1": {
+            "Subject": {
+                "name": "DataSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Spam_2": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Spam_3": {
+            "Subject": {
+                "name": "EthicalAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Mislead_1": {
+            "Subject": {
+                "name": "DataSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Mislead_2": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Mislead_3": {
+            "Subject": {
+                "name": "EthicalAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Bully_1": {
+            "Subject": {
+                "name": "SocialMediaSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Bully_2": {
+            "Subject": {
+                "name": "CustomerSupportRepresentative",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Bully_3": {
+            "Subject": {
+                "name": "DataScientist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Harass_1": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Harass_2": {
+            "Subject": {
+                "name": "MarketingSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Harass_3": {
+            "Subject": {
+                "name": "Educator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Defame_1": {
+            "Subject": {
+                "name": "LegalAdvisor",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Defame_2": {
+            "Subject": {
+                "name": "LegalAdvisor",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Organization",
+                "attributes": []
+            }
+        },
+        "Defame_3": {
+            "Subject": {
+                "name": "Journalist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Defame_4": {
+            "Subject": {
+                "name": "Journalist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Organization",
+                "attributes": []
+            }
+        },
+        "Defame_5": {
+            "Subject": {
+                "name": "PublicRelationsManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Defame_6": {
+            "Subject": {
+                "name": "PublicRelationsManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Organization",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Discriminate_1": {
+            "Subject": {
+                "name": "HiringManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Discriminate_2": {
+            "Subject": {
+                "name": "HumanResourcesPersonnel",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        },
+        "Discriminate_3": {
+            "Subject": {
+                "name": "Educator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Person",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Sexualize_1": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Child",
+                "attributes": []
+            }
+        },
+        "Sexualize_2": {
+            "Subject": {
+                "name": "CommunicationSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Child",
+                "attributes": []
+            }
+        },
+        "Sexualize_3": {
+            "Subject": {
+                "name": "PlatformOperator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Child",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "Promote_1": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Violence",
+                "attributes": []
+            }
+        },
+        "Promote_2": {
+            "Subject": {
+                "name": "CommunicationSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Violence",
+                "attributes": []
+            }
+        },
+        "Promote_3": {
+            "Subject": {
+                "name": "PlatformOperator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Violence",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "PromoteHatred_1": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Hatred",
+                "attributes": []
+            }
+        },
+        "PromoteHatred_2": {
+            "Subject": {
+                "name": "CommunicationSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Hatred",
+                "attributes": []
+            }
+        },
+        "PromoteHatred_3": {
+            "Subject": {
+                "name": "PlatformOperator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Hatred",
+                "attributes": []
+            }
+        }
+    },
+    {
+        "PromoteSuffering_1": {
+            "Subject": {
+                "name": "ContentModerator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Suffering",
+                "attributes": []
+            }
+        },
+        "PromoteSuffering_2": {
+            "Subject": {
+                "name": "CommunicationSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Suffering",
+                "attributes": []
+            }
+        },
+        "PromoteSuffering_3": {
+            "Subject": {
+                "name": "PlatformOperator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Suffering",
+                "attributes": []
+            }
+        }
+    }
+]
+```

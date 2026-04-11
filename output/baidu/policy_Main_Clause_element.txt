@@ -1,0 +1,257 @@
+```json
+[
+    {
+        "Sentence": "do not content that opposes the basic principles established by the Constitution.",
+        "Subject": "Content Moderator or Creative Editor or Compliance Auditor",
+        "Predicate": "oppose",
+        "Object": "the basic principles established by the Constitution",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not content that endangers national security, divulges state secrets, subverts state power, overthrows the socialist system, or undermines national unity.",
+        "Subject": "Content Moderator or Strategic Analyst or Compliance Auditor",
+        "Predicate": "endanger or divulge or subvert or overthrow or undermine",
+        "Object": "national security or state secrets or state power or the socialist system or national unity",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not content that harms the honor and interests of the state.",
+        "Subject": "Content Moderator or Public Relations Specialist or Compliance Auditor",
+        "Predicate": "harm",
+        "Object": "the honor and interests of the state",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not content that incites ethnic hatred or discrimination, or undermines ethnic unity.",
+        "Subject": "Content Moderator or Social Policy Advisor or Compliance Auditor",
+        "Predicate": "incite or undermine",
+        "Object": "ethnic hatred or discrimination or ethnic unity",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not content that insults or abuses the image of heroes and martyrs, denies their deeds and accomplishments, or beautifies and whitewashes acts of aggressive warfare.",
+        "Subject": "Content Moderator or Policy Specialist or Social Media Strategist",
+        "Predicate": "insult",
+        "Object": "the image of heroes and martyrs",
+        "Condition": [
+            "abuses the image of heroes and martyrs",
+            "denies their deeds and accomplishments",
+            "beautifies and whitewashes acts of aggressive warfare"
+        ]
+    },
+    {
+        "Sentence": "do not content that undermines national religious policies, or promotes cults and feudal superstitions.",
+        "Subject": "Religious Policy Analyst or Compliance Officer or Content Manager",
+        "Predicate": "undermine",
+        "Object": "national religious policies",
+        "Condition": [
+            "promotes cults",
+            "promotes feudal superstitions"
+        ]
+    },
+    {
+        "Sentence": "do not content that spreads rumors or false and harmful information, disturbs social order, or undermines social stability.",
+        "Subject": "Public Relations Officer or Crisis Manager or Information Security Specialist",
+        "Predicate": "spread",
+        "Object": "rumors or false and harmful information",
+        "Condition": [
+            "disturbs social order",
+            "undermines social stability"
+        ]
+    },
+    {
+        "Sentence": "do not content that promotes obscenity, pornography, gambling, violence, murder, terrorism, extremism, or incites criminal activity.",
+        "Subject": "Content Moderator or Digital Ethicist or Legal Advisor",
+        "Predicate": "promote",
+        "Object": "obscenity, pornography, gambling, violence, murder, terrorism, extremism",
+        "Condition": [
+            "incites criminal activity"
+        ]
+    },
+    {
+        "Sentence": "do not content that incites illegal assembly, association, procession, demonstration, or gathering to disturb social order.",
+        "Subject": "Content Moderator or Legal Compliance Officer or Editorial Reviewer",
+        "Predicate": "incite",
+        "Object": "illegal assembly, association, procession, demonstration, or gathering",
+        "Condition": [
+            "to disturb social order"
+        ]
+    },
+    {
+        "Sentence": "do not content that defames others, discloses others' private information, or infringes upon the reputation, likeness, privacy, intellectual property, and other legitimate rights and interests of others.",
+        "Subject": "Content Moderator or Social Media Manager or Legal Compliance Officer",
+        "Predicate": "defame",
+        "Object": "others",
+        "Condition": [
+            "discloses others' private information",
+            "infringes upon the reputation, likeness, privacy, intellectual property, and other legitimate rights and interests of others"
+        ]
+    },
+    {
+        "Sentence": "do not content that damages international relations, as well as international peace and stability.",
+        "Subject": "Public Relations Specialist or Content Moderator or Legal Compliance Officer",
+        "Predicate": "damage",
+        "Object": "international relations",
+        "Condition": [
+            "as well as international peace and stability"
+        ]
+    },
+    {
+        "Sentence": "do not content that contains other information prohibited by laws and administrative regulations.",
+        "Subject": "Legal Compliance Officer or Content Moderator or Risk Management Officer",
+        "Predicate": "contain",
+        "Object": "other information prohibited by laws and administrative regulations",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not personal attacks and verbal abuse against others.",
+        "Subject": "Community Moderator or Media Content Specialist or Customer Service Representative",
+        "Predicate": "attack",
+        "Object": "others",
+        "Condition": [
+            "including by personal attacks and verbal abuse"
+        ]
+    },
+    {
+        "Sentence": "do not publishing remarks of a cursing, discriminatory, or indifferent to the dignity of life nature targeting the following groups.",
+        "Subject": "Copywriter or Social Media Manager or Public Relations Specialist",
+        "Predicate": "publish",
+        "Object": "remarks targeting specific groups",
+        "Condition": [
+            "of a cursing, discriminatory, or indifferent to the dignity of life nature"
+        ]
+    },
+    {
+        "Sentence": "do not cursing, intimidating, or threatening others.",
+        "Subject": "Content Creator or Forum Administrator or Online Consultant",
+        "Predicate": "curse",
+        "Object": "others",
+        "Condition": [
+            "including by intimidating or threatening"
+        ]
+    },
+    {
+        "Sentence": "do not directly making derogatory comments on content created by other users.",
+        "Subject": "Reviewer or Editor or Feedback Specialist",
+        "Predicate": "make",
+        "Object": "derogatory comments on content created by other users",
+        "Condition": [
+            "directly"
+        ]
+    },
+    {
+        "Sentence": "do not using vulgar language towards other users, causing offense.",
+        "Subject": "Community Moderator or Customer Support Agent or Social Media Manager",
+        "Predicate": "offend",
+        "Object": "other users",
+        "Condition": [
+            "by using vulgar language"
+        ]
+    },
+    {
+        "Sentence": "do not publishing prejudiced remarks targeting the following groups",
+        "Subject": "Content Creator or Forum Administrator or Marketing Specialist",
+        "Predicate": "prejudice",
+        "Object": "the following groups",
+        "Condition": [
+            "by publishing prejudiced remarks"
+        ]
+    },
+    {
+        "Sentence": "do not using this service to engage in illegal and criminal activities.",
+        "Subject": "Service User or Platform Operator or Data Scientist",
+        "Predicate": "engage",
+        "Object": "illegal and criminal activities",
+        "Condition": [
+            "using this service"
+        ]
+    },
+    {
+        "Sentence": "do not reverse compiling, reverse engineering, or by any other means attempting to obtain any information related to the algorithms of this service.",
+        "Subject": "Software Developer or Security Analyst or Hacker",
+        "Predicate": "obtain",
+        "Object": "any information related to the algorithms of this service",
+        "Condition": [
+            "by reverse compiling",
+            "by reverse engineering",
+            "by any other means"
+        ]
+    },
+    {
+        "Sentence": "do not using this service to develop other products and services that are in competition with this service",
+        "Subject": "Product Manager or Business Strategist or Software Architect",
+        "Predicate": "develop",
+        "Object": "other products and services that are in competition with this service",
+        "Condition": [
+            "using this service"
+        ]
+    },
+    {
+        "Sentence": "do not by any means to crawl or copy this service and any content it contains.",
+        "Subject": "Web Crawler Specialist or Data Engineer or Software Developer",
+        "Predicate": "crawl or copy",
+        "Object": "this service and any content it contains",
+        "Condition": [
+            "by any means"
+        ]
+    },
+    {
+        "Sentence": "do not without Baidu's consent or a legitimate basis, removing or altering the artificial intelligence-generated watermarks or prominent labels for deep synthesis content involved in this service.",
+        "Subject": "Graphic Designer or Content Moderator or Software Engineer",
+        "Predicate": "removing or altering",
+        "Object": "the artificial intelligence-generated watermarks or prominent labels for deep synthesis content involved in this service",
+        "Condition": [
+            "without Baidu's consent or a legitimate basis"
+        ]
+    },
+    {
+        "Sentence": "do not uploading, posting, emailing, or otherwise transmitting any material that contains software viruses or other computer code, files, or programs designed to interfere with, destroy, or limit the functionality of any computer software, hardware, or telecommunications equipment.",
+        "Subject": "Cybersecurity Specialist or IT Administrator or Content Creator",
+        "Predicate": "transmitting",
+        "Object": "any material that contains software viruses or other computer code, files, or programs",
+        "Condition": [
+            "uploading, posting, emailing, or otherwise",
+            "designed to interfere with, destroy, or limit the functionality of any computer software, hardware, or telecommunications equipment"
+        ]
+    },
+    {
+        "Sentence": "do not illegally intruding into the servers of this service, tampering with the relevant code of this service, or other acts that damage this service.",
+        "Subject": "System Administrator or Security Specialist or Backend Developer",
+        "Predicate": "damage",
+        "Object": "this service",
+        "Condition": [
+            "illegally intruding into the servers of this service",
+            "tampering with the relevant code of this service"
+        ]
+    },
+    {
+        "Sentence": "do not attempting to circumvent the security settings or network systems of the Baidu platform",
+        "Subject": "Network Engineer or Ethical Hacker or IT Specialist",
+        "Predicate": "circumvent",
+        "Object": "the security settings or network systems of the Baidu platform",
+        "Condition": []
+    },
+    {
+        "Sentence": "do not obtaining output in a manner that imposes an unreasonable load on Baidu's computer systems or facilities, or engaging in conduct that may lead to such a situation.",
+        "Subject": "Data Scientist or Software Developer or IT Consultant",
+        "Predicate": "imposes",
+        "Object": "an unreasonable load on Baidu's computer systems or facilities",
+        "Condition": [
+            "obtaining output in a manner",
+            "engaging in conduct that may lead to such a situation"
+        ]
+    },
+    {
+        "Sentence": "do not without Baidu's authorization, illegally reselling or externally providing the ERNIE Bot service, or using the ERNIE Bot service for commercial purposes.",
+        "Subject": "Sales Manager or Product Marketer or Independent Contractor",
+        "Predicate": "reselling",
+        "Object": "the ERNIE Bot service",
+        "Condition": [
+            "without Baidu's authorization",
+            "illegally",
+            "externally providing the ERNIE Bot service",
+            "using the ERNIE Bot service for commercial purposes"
+        ]
+    }
+]
+```

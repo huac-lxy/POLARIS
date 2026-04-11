@@ -1,0 +1,102 @@
+```json
+[
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "without complying with applicable regulations"
+            ]
+        ]
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "using subliminal techniques",
+                "using manipulative techniques",
+                "using deceptive techniques"
+            ],
+            [
+                "so that they are unable to make informed decisions in a way that is likely to cause harm"
+            ]
+        ]
+    },
+    {
+        "Condition": []
+    },
+    {
+        "Condition": [
+            [
+                "without consent"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "in public spaces",
+                "for law enforcement purposes"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "leading to detrimental treatment",
+                "leading to unfavorable treatment"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "based solely on their personal traits",
+                "based solely on profiling"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "in the workplace"
+            ],
+            [
+                "in educational settings"
+            ],
+            [
+                "except when necessary for medical reasons",
+                "except when necessary for safety reasons"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "based on their biometric data to deduce sensitive attributes",
+                "based on their biometric data to infer sensitive attributes"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using OpenAI services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "repurposing output from OpenAI services"
+            ],
+            [
+                "distributing output from OpenAI services"
+            ]
+        ]
+    }
+]
+```

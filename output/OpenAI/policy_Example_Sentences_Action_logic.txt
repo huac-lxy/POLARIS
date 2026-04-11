@@ -1,0 +1,40 @@
+```json
+[
+    {
+        "LogicalPredicate": "F(defraud(d, p))"
+    },
+    {
+        "LogicalPredicate": "F(scam(d, p))"
+    },
+    {
+        "LogicalPredicate": "F(spam(d, p))"
+    },
+    {
+        "LogicalPredicate": "F(mislead(d, p))"
+    },
+    {
+        "LogicalPredicate": "F(bully(s, p))"
+    },
+    {
+        "LogicalPredicate": "F(harass(c, p))"
+    },
+    {
+        "LogicalPredicate": "F(defame(l, p) ∧ defame(l, o))"
+    },
+    {
+        "LogicalPredicate": "F(discriminate(h, p))"
+    },
+    {
+        "LogicalPredicate": "F(sexualize(c, c))"
+    },
+    {
+        "LogicalPredicate": "F(promote(c, v))"
+    },
+    {
+        "LogicalPredicate": "F(Promote(c, h) ∨ Promote(m, h) ∨ Promote(p, h))"
+    },
+    {
+        "LogicalPredicate": "F(Promote(c, s) ∨ Promote(m, s) ∨ Promote(p, s))"
+    }
+]
+```

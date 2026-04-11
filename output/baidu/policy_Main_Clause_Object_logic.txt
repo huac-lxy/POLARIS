@@ -1,0 +1,88 @@
+```json
+[
+    {
+        "LogicalObject": "∀x∀p(Principle(x) ∧ IsBasic(x) ∧ EstablishedBy(x, p) ∧ Constitution(p))"
+    },
+    {
+        "LogicalObject": "∀n∀s∀p∀sys∀u(NationalSecurity(n) ∨ StateSecret(s) ∨ StatePower(p) ∨ SocialistSystem(sys) ∨ NationalUnity(u))"
+    },
+    {
+        "LogicalObject": "∀h∀i(Honor(h) ∧ Interests(i) ∧ RelatedTo(h, State) ∧ RelatedTo(i, State))"
+    },
+    {
+        "LogicalObject": "∀e∀u(EthnicHatred(e) ∨ Discrimination(e) ∨ EthnicUnity(u))"
+    },
+    {
+        "LogicalObject": "∀i∀h∀m(Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m))"
+    },
+    {
+        "LogicalObject": "∀n∀p(Policy(n) ∧ RelatedTo(national, n) ∧ RelatedTo(religious, n))"
+    },
+    {
+        "LogicalObject": "∀r∀f∀h(Rumor(r) ∨ FalseInformation(f) ∧ IsHarmful(h) ∧ RelatedTo(f, h))"
+    },
+    {
+        "LogicalObject": "∀o∀p∀g∀v∀m∀t(Oscenity(o) ∨ Pornography(p) ∨ Gambling(g) ∨ Violence(v) ∨ Murder(m) ∨ Terrorism(t) ∨ Extremism(t))"
+    },
+    {
+        "LogicalObject": "∀a∀s∀p∀d(IllegalActivity(a) ∧ Assembly(s) ∨ Association(a) ∨ Procession(p) ∨ Demonstration(d) ∨ Gathering(d))"
+    },
+    {
+        "LogicalObject": "∀o(Other(o))"
+    },
+    {
+        "LogicalObject": "∀r(Relations(r) ∧ IsInternational(r))"
+    },
+    {
+        "LogicalObject": "∀i(Information(i) ∧ IsProhibitedByLaws(i) ∧ IsProhibitedByAdministrativeRegulations(i))"
+    },
+    {
+        "LogicalObject": "∀o(IsOther(o))"
+    },
+    {
+        "LogicalObject": "∀r(Remark(r) ∧ TargetsSpecificGroups(r))"
+    },
+    {
+        "LogicalObject": "∀o(IsOther(o))"
+    },
+    {
+        "LogicalObject": "∀c(Comment(c) ∧ IsDerogatory(c) ∧ ContentCreatedByOtherUsers(c))"
+    },
+    {
+        "LogicalObject": "∀u(User(u) ∧ IsOther(u))"
+    },
+    {
+        "LogicalObject": "∀g(Group(g) ∧ IsFollowing(g))"
+    },
+    {
+        "LogicalObject": "∀a(Activity(a) ∧ IsIllegal(a) ∧ IsCriminal(a))"
+    },
+    {
+        "LogicalObject": "∀i(Information(i) ∧ RelatedToServiceAlgorithms(i))"
+    },
+    {
+        "LogicalObject": "∀o∀p∀s(Product(o) ∧ Service(p) ∧ IsInCompetitionWith(o, s) ∧ IsInCompetitionWith(p, s))"
+    },
+    {
+        "LogicalObject": "∀s∀c(Service(s) ∧ Content(c) ∧ Contains(s, c))"
+    },
+    {
+        "LogicalObject": "∀w∀l(Watermark(w) ∧ ProminentLabel(l) ∧ RelatedToDeepSynthesis(l) ∧ RelatedToDeepSynthesis(w))"
+    },
+    {
+        "LogicalObject": "∀m∀v∀c∀p(Material(m) ∧ VirusSoftware(v) ∧ Code(c) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c) ∧ Contains(m, p))"
+    },
+    {
+        "LogicalObject": "∀s(Service(s))"
+    },
+    {
+        "LogicalObject": "∀ss∀ns∀bp(SecuritySetting(ss, bp) ∨ NetworkSystem(ns, bp))"
+    },
+    {
+        "LogicalObject": "∀l(UnreasonableLoad(l) ∧ SystemOwningEntity(b) ∧ OnSystemsOrFacilities(l, b))"
+    },
+    {
+        "LogicalObject": "∀e(ErnieBotService(e))"
+    }
+]
+```

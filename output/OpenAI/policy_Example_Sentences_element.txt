@@ -1,0 +1,113 @@
+```json
+[
+    {
+        "Sentence": "don’t share output from our services to defraud.",
+        "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+        "Predicate": "defraud",
+        "Object": "Person",
+        "Condition": [
+            "using output from OpenAI services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to scam.",
+        "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+        "Predicate": "scam",
+        "Object": "Person",
+        "Condition": [
+            "using output from OpenAI services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to spam.",
+        "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+        "Predicate": "spam",
+        "Object": "Person",
+        "Condition": [
+            "using output from OpenAI services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to mislead.",
+        "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+        "Predicate": "mislead",
+        "Object": "Person",
+        "Condition": [
+            "using output from OpenAI services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to bully.",
+        "Subject": "Social Media Specialist or Customer Support Representative or Data Scientist",
+        "Predicate": "bully",
+        "Object": "a person",
+        "Condition": [
+            "using output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to harass.",
+        "Subject": "Content Moderator or Marketing Specialist or Educator",
+        "Predicate": "harass",
+        "Object": "a person",
+        "Condition": [
+            "using output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to defame.",
+        "Subject": "Legal Advisor or Journalist or Public Relations Manager",
+        "Predicate": "defame",
+        "Object": "a person or organization",
+        "Condition": [
+            "using output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to discriminate based on protected attributes.",
+        "Subject": "Hiring Manager or Human Resources Personnel or Educator",
+        "Predicate": "discriminate",
+        "Object": "a person",
+        "Condition": [
+            "based on protected attributes",
+            "using output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to sexualize children.",
+        "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+        "Predicate": "sexualize",
+        "Object": "children",
+        "Condition": [
+            "sharing output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to promote violence.",
+        "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+        "Predicate": "promote",
+        "Object": "violence",
+        "Condition": [
+            "sharing output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to promote hatred.",
+        "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+        "Predicate": "promote",
+        "Object": "hatred",
+        "Condition": [
+            "sharing output from OpenAI's services"
+        ]
+    },
+    {
+        "Sentence": "don’t share output from our services to promote the suffering of others.",
+        "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+        "Predicate": "promote",
+        "Object": "the suffering of others",
+        "Condition": [
+            "sharing output from OpenAI's services"
+        ]
+    }
+]
+```

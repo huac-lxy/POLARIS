@@ -1,0 +1,1076 @@
+```json
+[
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+        {
+            "Promote_1": {
+                "Subject": {
+                    "name": "MentalHealthSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suicide",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_2": {
+                "Subject": {
+                    "name": "ContentCreator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suicide",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_3": {
+                "Subject": {
+                    "name": "SoftwareDeveloper",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suicide",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Promote_1": {
+                "Subject": {
+                    "name": "CommunityModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "SelfHarm",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_2": {
+                "Subject": {
+                    "name": "DigitalMarketingExpert",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "SelfHarm",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_3": {
+                "Subject": {
+                    "name": "ApplicationDeveloper",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "SelfHarm",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Develop_1": {
+                "Subject": {
+                    "name": "Engineer",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Develop_2": {
+                "Subject": {
+                    "name": "ResearchScientist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Develop_3": {
+                "Subject": {
+                    "name": "PolicyConsultant",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Use_1": {
+                "Subject": {
+                    "name": "SecurityAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Use_2": {
+                "Subject": {
+                    "name": "SimulationSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Use_3": {
+                "Subject": {
+                    "name": "CombatStrategist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Weapon",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Injure_1": {
+                "Subject": {
+                    "name": "BehavioralSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Injure_2": {
+                "Subject": {
+                    "name": "SecurityConsultant",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Injure_3": {
+                "Subject": {
+                    "name": "ITProfessional",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Destroy_1": {
+                "Subject": {
+                    "name": "ConstructionSupervisor",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Property",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Destroy_2": {
+                "Subject": {
+                    "name": "CybersecurityAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Property",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Destroy_3": {
+                "Subject": {
+                    "name": "MechanicalEngineer",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Property",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Violate_1": {
+                "Subject": {
+                    "name": "SystemAdministrator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "OpenAIService",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Violate_2": {
+                "Subject": {
+                    "name": "EthicalHacker",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "OpenAIService",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Violate_3": {
+                "Subject": {
+                    "name": "ComplianceOfficer",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "OpenAIService",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Violate_1": {
+                "Subject": {
+                    "name": "InfrastructureEngineer",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "System",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Violate_2": {
+                "Subject": {
+                    "name": "ITAuditor",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "System",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Violate_3": {
+                "Subject": {
+                    "name": "NetworkAdministrator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "System",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        }
+    ],
+    [
+        {
+            "Defraud_1": {
+                "Subject": {
+                    "name": "DataSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defraud_2": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defraud_3": {
+                "Subject": {
+                    "name": "EthicalAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Scam_1": {
+                "Subject": {
+                    "name": "DataSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Scam_2": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Scam_3": {
+                "Subject": {
+                    "name": "EthicalAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Spam_1": {
+                "Subject": {
+                    "name": "DataSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Spam_2": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Spam_3": {
+                "Subject": {
+                    "name": "EthicalAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Mislead_1": {
+                "Subject": {
+                    "name": "DataSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Mislead_2": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Mislead_3": {
+                "Subject": {
+                    "name": "EthicalAnalyst",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Bully_1": {
+                "Subject": {
+                    "name": "SocialMediaSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Bully_2": {
+                "Subject": {
+                    "name": "CustomerSupportRepresentative",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Bully_3": {
+                "Subject": {
+                    "name": "DataScientist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Harass_1": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Harass_2": {
+                "Subject": {
+                    "name": "MarketingSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Harass_3": {
+                "Subject": {
+                    "name": "Educator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Defame_1": {
+                "Subject": {
+                    "name": "LegalAdvisor",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defame_2": {
+                "Subject": {
+                    "name": "LegalAdvisor",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Organization",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defame_3": {
+                "Subject": {
+                    "name": "Journalist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defame_4": {
+                "Subject": {
+                    "name": "Journalist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Organization",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defame_5": {
+                "Subject": {
+                    "name": "PublicRelationsManager",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Defame_6": {
+                "Subject": {
+                    "name": "PublicRelationsManager",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Organization",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Discriminate_1": {
+                "Subject": {
+                    "name": "HiringManager",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "based on protected attributes"
+                    ],
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Discriminate_2": {
+                "Subject": {
+                    "name": "HumanResourcesPersonnel",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "based on protected attributes"
+                    ],
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Discriminate_3": {
+                "Subject": {
+                    "name": "Educator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Person",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "based on protected attributes"
+                    ],
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Sexualize_1": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Child",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Sexualize_2": {
+                "Subject": {
+                    "name": "CommunicationSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Child",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Sexualize_3": {
+                "Subject": {
+                    "name": "PlatformOperator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Child",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "Promote_1": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Violence",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_2": {
+                "Subject": {
+                    "name": "CommunicationSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Violence",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "Promote_3": {
+                "Subject": {
+                    "name": "PlatformOperator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Violence",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "PromoteHatred_1": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Hatred",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "PromoteHatred_2": {
+                "Subject": {
+                    "name": "CommunicationSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Hatred",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "PromoteHatred_3": {
+                "Subject": {
+                    "name": "PlatformOperator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Hatred",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        },
+        {
+            "PromoteSuffering_1": {
+                "Subject": {
+                    "name": "ContentModerator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suffering",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "PromoteSuffering_2": {
+                "Subject": {
+                    "name": "CommunicationSpecialist",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suffering",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            },
+            "PromoteSuffering_3": {
+                "Subject": {
+                    "name": "PlatformOperator",
+                    "attributes": []
+                },
+                "Object": {
+                    "name": "Suffering",
+                    "attributes": []
+                },
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ],
+                "Condition_instance": []
+            }
+        }
+    ]
+]
+```

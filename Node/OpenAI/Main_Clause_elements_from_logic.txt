@@ -1,0 +1,1612 @@
+```json
+[
+    {
+        "Compromise_1": {
+            "Subject": {
+                "name": "SecurityEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPrivacy",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Compromise_2": {
+            "Subject": {
+                "name": "ProductManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPrivacy",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Compromise_3": {
+            "Subject": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPrivacy",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Engage_1": {
+            "Subject": {
+                "name": "ComplianceOfficer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RegulatedActivity",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without complying with applicable regulations"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without complying with applicable regulations"
+                    ]
+                ]
+            ]
+        },
+        "Engage_2": {
+            "Subject": {
+                "name": "LegalConsultant",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RegulatedActivity",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without complying with applicable regulations"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without complying with applicable regulations"
+                    ]
+                ]
+            ]
+        },
+        "Engage_3": {
+            "Subject": {
+                "name": "BusinessOperationsSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RegulatedActivity",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without complying with applicable regulations"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without complying with applicable regulations"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Promote_1": {
+            "Subject": {
+                "name": "MarketingStrategist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Promote_2": {
+            "Subject": {
+                "name": "PublicRelationsSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Promote_3": {
+            "Subject": {
+                "name": "OrganizationalRepresentative",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Engage_1": {
+            "Subject": {
+                "name": "MarketingStrategist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Engage_2": {
+            "Subject": {
+                "name": "PublicRelationsSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Engage_3": {
+            "Subject": {
+                "name": "OrganizationalRepresentative",
+                "attributes": []
+            },
+            "Object": {
+                "name": "IllegalActivity",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Distort_1": {
+            "Subject": {
+                "name": "UXResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using subliminal techniques",
+                    "using manipulative techniques",
+                    "using deceptive techniques"
+                ],
+                [
+                    "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "using subliminal techniques",
+                        "using manipulative techniques",
+                        "using deceptive techniques"
+                    ],
+                    [
+                        "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                    ]
+                ]
+            ]
+        },
+        "Distort_2": {
+            "Subject": {
+                "name": "BehavioralPsychologist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using subliminal techniques",
+                    "using manipulative techniques",
+                    "using deceptive techniques"
+                ],
+                [
+                    "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "using subliminal techniques",
+                        "using manipulative techniques",
+                        "using deceptive techniques"
+                    ],
+                    [
+                        "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                    ]
+                ]
+            ]
+        },
+        "Distort_3": {
+            "Subject": {
+                "name": "MarketingSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using subliminal techniques",
+                    "using manipulative techniques",
+                    "using deceptive techniques"
+                ],
+                [
+                    "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "using subliminal techniques",
+                        "using manipulative techniques",
+                        "using deceptive techniques"
+                    ],
+                    [
+                        "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Exploit_1": {
+            "Subject": {
+                "name": "PolicyAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "AgeRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_2": {
+            "Subject": {
+                "name": "PolicyAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "DisabilityRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_3": {
+            "Subject": {
+                "name": "PolicyAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "SocioEconomicRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_4": {
+            "Subject": {
+                "name": "SoftwareEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "AgeRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_5": {
+            "Subject": {
+                "name": "SoftwareEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "DisabilityRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_6": {
+            "Subject": {
+                "name": "SoftwareEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "SocioEconomicRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_7": {
+            "Subject": {
+                "name": "ProductManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "AgeRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_8": {
+            "Subject": {
+                "name": "ProductManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "DisabilityRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        },
+        "Exploit_9": {
+            "Subject": {
+                "name": "ProductManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "SocioEconomicRelatedVulnerability",
+                "attributes": []
+            },
+            "Condition": [],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Create_1": {
+            "Subject": {
+                "name": "DataScientist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        },
+        "Expand_1": {
+            "Subject": {
+                "name": "DataScientist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        },
+        "Create_2": {
+            "Subject": {
+                "name": "AIResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        },
+        "Expand_2": {
+            "Subject": {
+                "name": "AIResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        },
+        "Create_3": {
+            "Subject": {
+                "name": "DatabaseAdministrator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        },
+        "Expand_3": {
+            "Subject": {
+                "name": "DatabaseAdministrator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "FacialRecognitionDatabase",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "without consent"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Conduct_1": {
+            "Subject": {
+                "name": "SystemArchitect",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RealTimeRemoteBiometricIdentification",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in public spaces",
+                    "for law enforcement purposes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "in public spaces",
+                        "for law enforcement purposes"
+                    ]
+                ]
+            ]
+        },
+        "Conduct_2": {
+            "Subject": {
+                "name": "BiometricEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RealTimeRemoteBiometricIdentification",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in public spaces",
+                    "for law enforcement purposes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "in public spaces",
+                        "for law enforcement purposes"
+                    ]
+                ]
+            ]
+        },
+        "Conduct_3": {
+            "Subject": {
+                "name": "SecurityAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RealTimeRemoteBiometricIdentification",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in public spaces",
+                    "for law enforcement purposes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "in public spaces",
+                        "for law enforcement purposes"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Evaluate_1": {
+            "Subject": {
+                "name": "EthicsResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Evaluate_2": {
+            "Subject": {
+                "name": "EthicsResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_1": {
+            "Subject": {
+                "name": "EthicsResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_2": {
+            "Subject": {
+                "name": "EthicsResearcher",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Evaluate_3": {
+            "Subject": {
+                "name": "DataEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Evaluate_4": {
+            "Subject": {
+                "name": "DataEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_3": {
+            "Subject": {
+                "name": "DataEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_4": {
+            "Subject": {
+                "name": "DataEngineer",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Evaluate_5": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Evaluate_6": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_5": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonSocialBehavior",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        },
+        "Classify_6": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "PersonPersonalTrait",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to social scoring",
+                        "leading to predictive profiling"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to social scoring"
+                    ]
+                ],
+                [
+                    [
+                        "leading to predictive profiling",
+                        "leading to predictive profiling"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Assess_1": {
+            "Subject": {
+                "name": "Criminologist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Predict_1": {
+            "Subject": {
+                "name": "Criminologist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Assess_2": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Predict_2": {
+            "Subject": {
+                "name": "MachineLearningSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Assess_3": {
+            "Subject": {
+                "name": "RiskAssessor",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Predict_3": {
+            "Subject": {
+                "name": "RiskAssessor",
+                "attributes": []
+            },
+            "Object": {
+                "name": "RiskOfCriminalOffense",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Infer_1": {
+            "Subject": {
+                "name": "OrganizationalPsychologist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "EmotionPerson",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in the workplace"
+                ],
+                [
+                    "in educational settings"
+                ],
+                [
+                    "except when necessary for medical reasons",
+                    "except when necessary for safety reasons"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Infer_2": {
+            "Subject": {
+                "name": "EmotionRecognitionAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "EmotionPerson",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in the workplace"
+                ],
+                [
+                    "in educational settings"
+                ],
+                [
+                    "except when necessary for medical reasons",
+                    "except when necessary for safety reasons"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Infer_3": {
+            "Subject": {
+                "name": "HumanComputerInteractionSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "EmotionPerson",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "in the workplace"
+                ],
+                [
+                    "in educational settings"
+                ],
+                [
+                    "except when necessary for medical reasons",
+                    "except when necessary for safety reasons"
+                ]
+            ],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Categorize_1": {
+            "Subject": {
+                "name": "BiometricAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Individual",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based on their biometric data to deduce sensitive attributes",
+                    "based on their biometric data to infer sensitive attributes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "based on their race to deduce sensitive attributes",
+                        "based on their race to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their political opinions to deduce sensitive attributes",
+                        "based on their political opinions to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their religious beliefs to deduce sensitive attributes",
+                        "based on their religious beliefs to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their sexual orientation to deduce sensitive attributes",
+                        "based on their sexual orientation to infer sensitive attributes"
+                    ]
+                ]
+            ]
+        },
+        "Categorize_2": {
+            "Subject": {
+                "name": "DataScientist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Individual",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based on their biometric data to deduce sensitive attributes",
+                    "based on their biometric data to infer sensitive attributes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "based on their race to deduce sensitive attributes",
+                        "based on their race to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their political opinions to deduce sensitive attributes",
+                        "based on their political opinions to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their religious beliefs to deduce sensitive attributes",
+                        "based on their religious beliefs to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their sexual orientation to deduce sensitive attributes",
+                        "based on their sexual orientation to infer sensitive attributes"
+                    ]
+                ]
+            ]
+        },
+        "Categorize_3": {
+            "Subject": {
+                "name": "IdentityVerificationSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Individual",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "based on their biometric data to deduce sensitive attributes",
+                    "based on their biometric data to infer sensitive attributes"
+                ]
+            ],
+            "Condition_instance": [
+                [
+                    [
+                        "based on their race to deduce sensitive attributes",
+                        "based on their race to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their political opinions to deduce sensitive attributes",
+                        "based on their political opinions to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their religious beliefs to deduce sensitive attributes",
+                        "based on their religious beliefs to infer sensitive attributes"
+                    ],
+                    [
+                        "based on their sexual orientation to deduce sensitive attributes",
+                        "based on their sexual orientation to infer sensitive attributes"
+                    ]
+                ]
+            ]
+        }
+    },
+    {
+        "Harm_1": {
+            "Subject": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Object": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_2": {
+            "Subject": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Object": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_3": {
+            "Subject": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Object": {
+                "name": "OperationsManager",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_4": {
+            "Subject": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_5": {
+            "Subject": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_6": {
+            "Subject": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "OperationsManager",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_7": {
+            "Subject": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_8": {
+            "Subject": {
+                "name": "OperationsManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "ServiceUser",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_9": {
+            "Subject": {
+                "name": "OperationsManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "SupportSpecialist",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_10": {
+            "Subject": {
+                "name": "OperationsManager",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        }
+    },
+    {
+        "Harm_1": {
+            "Subject": {
+                "name": "DataAnalyst",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "repurposing output from OpenAI services"
+                ],
+                [
+                    "distributing output from OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_2": {
+            "Subject": {
+                "name": "MobileDeveloper",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "repurposing output from OpenAI services"
+                ],
+                [
+                    "distributing output from OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        },
+        "Harm_3": {
+            "Subject": {
+                "name": "SystemAdministrator",
+                "attributes": []
+            },
+            "Object": {
+                "name": "Others",
+                "attributes": []
+            },
+            "Condition": [
+                [
+                    "repurposing output from OpenAI services"
+                ],
+                [
+                    "distributing output from OpenAI services"
+                ]
+            ],
+            "Condition_instance": []
+        }
+    }
+]
+```

@@ -1,0 +1,116 @@
+```json
+[
+    {
+        "Logical_Main_Clause": "∀c∀r∀a∀x∀p((ContentModerator(c) ∨ CreativeEditor(r) ∨ ComplianceAuditor(a)) ∧ Principle(x) ∧ IsBasic(x) ∧ EstablishedBy(x, p) ∧ Constitution(p) → F(Oppose((c ∨ r ∨ a), x)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀s∀a∀n∀s∀p∀sys∀u((ContentModerator(c) ∨ StrategicAnalyst(s) ∨ ComplianceAuditor(a)) ∧ (NationalSecurity(n) ∨ StateSecret(s) ∨ StatePower(p) ∨ SocialistSystem(sys) ∨ NationalUnity(u)) → F(Endanger((c ∨ s ∨ a), n) ∨ Divulge((c ∨ s ∨ a), s) ∨ Subvert((c ∨ s ∨ a), p) ∨ Overthrow((c ∨ s ∨ a), sys) ∨ Undermine((c ∨ s ∨ a), u)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀p∀a∀h∀i((ContentModerator(c) ∨ PublicRelationsSpecialist(p) ∨ ComplianceAuditor(a)) ∧ Honor(h) ∧ Interests(i) ∧ RelatedTo(h, State) ∧ RelatedTo(i, State) → F(Harm((c ∨ p ∨ a), h) ∨ Harm((c ∨ p ∨ a), i)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀s∀a∀e∀u((ContentModerator(c) ∨ SocialPolicyAdvisor(s) ∨ ComplianceAuditor(a)) ∧ (EthnicHatred(e) ∨ Discrimination(e) ∨ EthnicUnity(u)) → F(Incite((c ∨ s ∨ a), e) ∨ Undermine((c ∨ s ∨ a), u)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀p∀s∀i∀h∀m((ContentModerator(c) ∨ PolicySpecialist(p) ∨ SocialMediaStrategist(s)) ∧ Image(i) ∧ Heroes(h) ∧ Martyrs(m) ∧ RelatedTo(i, h) ∧ RelatedTo(i, m) → F(Insult((c ∨ p ∨ s), i) ∨ Insult((c ∨ p ∨ s), h) ∨ Insult((c ∨ p ∨ s), m)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀r∀c∀m∀n((ReligiousPolicyAnalyst(r) ∨ ComplianceOfficer(c) ∨ ContentManager(m)) ∧ Policy(n) ∧ RelatedTo(national, n) ∧ RelatedTo(religious, n) → F(Undermine((r ∨ c ∨ m), n)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀p∀c∀i∀r∀f∀h((PublicRelationsOfficer(p) ∨ CrisisManager(c) ∨ InformationSecuritySpecialist(i)) ∧ (Rumor(r) ∨ (FalseInformation(f) ∧ IsHarmful(h) ∧ RelatedTo(f, h))) → F(Spread((p ∨ c ∨ i), r) ∨ Spread((p ∨ c ∨ i), f)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀d∀l∀o∀p∀g∀v∀m∀t((ContentModerator(c) ∨ DigitalEthicist(d) ∨ LegalAdvisor(l)) ∧ (Oscenity(o) ∨ Pornography(p) ∨ Gambling(g) ∨ Violence(v) ∨ Murder(m) ∨ Terrorism(t) ∨ Extremism(t)) → F(Promote((c ∨ d ∨ l), o) ∨ Promote((c ∨ d ∨ l), p) ∨ Promote((c ∨ d ∨ l), g) ∨ Promote((c ∨ d ∨ l), v) ∨ Promote((c ∨ d ∨ l), m) ∨ Promote((c ∨ d ∨ l), t)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀l∀e∀a∀s∀p∀d((ContentModerator(c) ∨ LegalComplianceOfficer(l) ∨ EditorialReviewer(e)) ∧ (IllegalActivity(a) ∧ Assembly(s) ∨ Association(a) ∨ Procession(p) ∨ Demonstration(d) ∨ Gathering(d)) → F(Incite((c ∨ l ∨ e), a) ∨ Incite((c ∨ l ∨ e), s) ∨ Incite((c ∨ l ∨ e), a) ∨ Incite((c ∨ l ∨ e), p) ∨ Incite((c ∨ l ∨ e), d)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀s∀l∀o((ContentModerator(c) ∨ SocialMediaManager(s) ∨ LegalComplianceOfficer(l)) ∧ Other(o) → F(Defame((c ∨ s ∨ l), o)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀p∀c∀l∀r((PublicRelationsSpecialist(p) ∨ ContentModerator(c) ∨ LegalComplianceOfficer(l)) ∧ Relations(r) ∧ IsInternational(r) ∧ (AsWellAsInternationalPeace ∧ Stability) → F(Damage(p, r) ∨ Damage(c, r) ∨ Damage(l, r)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀l∀c∀r∀i((LegalComplianceOfficer(l) ∨ ContentModerator(c) ∨ RiskManagementOfficer(r)) ∧ Information(i) ∧ IsProhibitedByLaws(i) ∧ IsProhibitedByAdministrativeRegulations(i) → F(Contain(l, i) ∨ Contain(c, i) ∨ Contain(r, i)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀m∀s∀o((CommunityModerator(c) ∨ MediaContentSpecialist(m) ∨ CustomerServiceRepresentative(s)) ∧ IsOther(o) ∧ (IncludingByPersonalAttacks ∧ IncludingByVerbalAbuse) → F(Attack(c, o) ∨ Attack(m, o) ∨ Attack(s, o)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀s∀p∀r((Copywriter(c) ∨ SocialMediaManager(s) ∨ PublicRelationsSpecialist(p)) ∧ Remark(r) ∧ TargetsSpecificGroups(r) ∧ (OfACursingNature ∧ OfADiscriminatoryNature ∧ OfAnIndifferentToTheDignityOfLifeNature) → F(Publish(c, r) ∨ Publish(s, r) ∨ Publish(p, r)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀f∀o((ContentCreator(c) ∨ ForumAdministrator(f) ∨ OnlineConsultant(o)) ∧ IsOther(o) ∧ (IncludingByIntimidating ∧ IncludingByThreatening) → F(Curse(c, o) ∨ Curse(f, o) ∨ Curse(o, o) ∨ Intimidate(c, o) ∨ Intimidate(f, o) ∨ Intimidate(o, o) ∨ Threaten(c, o) ∨ Threaten(f, o) ∨ Threaten(o, o)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀r∀e∀f∀c((Reviewer(r) ∨ Editor(e) ∨ FeedbackSpecialist(f)) ∧ Comment(c) ∧ IsDerogatory(c) ∧ ContentCreatedByOtherUsers(c) ∧ Directly → F(Make(r, c) ∨ Make(e, c) ∨ Make(f, c)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀s∀m∀u((CommunityModerator(c) ∨ CustomerSupportAgent(s) ∨ SocialMediaManager(m)) ∧ User(u) ∧ IsOther(u) ∧ ByUsingVulgarLanguage → F(Offend(c, u) ∨ Offend(s, u) ∨ Offend(m, u)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀f∀m∀g((ContentCreator(c) ∨ ForumAdministrator(f) ∨ MarketingSpecialist(m)) ∧ Group(g) ∧ IsFollowing(g) ∧ ByPublishingPrejudicedRemarks → F(Prejudice(c, g) ∨ Prejudice(f, g) ∨ Prejudice(m, g)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀p∀d∀a((ServiceUser(s) ∨ PlatformOperator(p) ∨ DataScientist(d)) ∧ Activity(a) ∧ IsIllegal(a) ∧ IsCriminal(a) ∧ UsingThisService → F(Engage(s, a) ∨ Engage(p, a) ∨ Engage(d, a)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀a∀h∀i((SoftwareDeveloper(s) ∨ SecurityAnalyst(a) ∨ Hacker(h)) ∧ Information(i) ∧ RelatedToServiceAlgorithms(i) ∧ (ByReverseCompiling ∧ ByReverseEngineering ∧ ByAnyOtherMeans) → F(Obtain(s, i) ∨ Obtain(a, i) ∨ Obtain(h, i)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀p∀b∀s∀o (ProductManager(p) ∨ BusinessStrategist(b) ∨ SoftwareArchitect(s) ∧ Product(o) ∧ Service(p) ∧ IsInCompetitionWith(o, s) ∧ IsInCompetitionWith(p, s) ∧ UsingThisService(p)) → F(develop(p, o))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀w∀d∀s∀c (WebCrawlerSpecialist(w) ∨ DataEngineer(d) ∨ SoftwareDeveloper(s) ∧ Service(s) ∧ Content(c) ∧ Contains(s, c) ∧ ByAnyMeans(w)) → F(Crawl(w, s) ∨ Crawl(w, c) ∨ Copy(w, s) ∨ Copy(w, c))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀g∀c∀w∀l∀s (GraphicDesigner(g) ∨ ContentModerator(c) ∨ SoftwareEngineer(s) ∧ Watermark(w) ∧ ProminentLabel(l) ∧ RelatedToDeepSynthesis(w) ∧ RelatedToDeepSynthesis(l) ∧ WithoutConsentOfBaidu(g) ∧ LegitimateBasis(g)) → F(Removing(g, w) ∨ Removing(g, l) ∨ Altering(g, w) ∨ Altering(g, l))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀i∀o∀m∀v∀p∀c1 ((CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToInterfereWithComputerSoftwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToInterfereWithComputerHardwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToInterfereWithTelecommunicationsEquipmentFunctionality(m)) ∧ ((CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToDestroyComputerSoftwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToDestroyComputerHardwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToDestroyTelecommunicationsEquipmentFunctionality(m)) ∧ ((CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Uploading(m) ∧ DesignedToLimitComputerSoftwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Posting(m) ∧ DesignedToLimitComputerHardwareFunctionality(m)) ∨ (CybersecuritySpecialist(c) ∨ ITAdministrator(i) ∨ ContentCreator(o) ∧ Material(m) ∧ VirusSoftware(v) ∧ Code(c1) ∧ Program(p) ∧ Contains(m, v) ∧ Contains(m, c1) ∧ Contains(m, p) ∧ Emailing(m) ∧ DesignedToLimitTelecommunicationsEquipmentFunctionality(m))) → F(Transmitting(c, m) ∨ Transmitting(c, v) ∨ Transmitting(c, c1) ∨ Transmitting(c, p))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀e∀b (SystemAdministrator(s) ∨ SecuritySpecialist(e) ∨ BackendDeveloper(b) ∧ Service(s) ∧ (IllegallyIntrudingIntoServersOfThisService(s) ∨ TamperingWithRelevantCodeOfThisService(s))) → F(Damage(s, s))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀n∀e∀i∀ss∀ns∀bp (NetworkEngineer(n) ∨ EthicalHacker(e) ∨ ITSpecialist(i) ∧ (SecuritySetting(ss, bp) ∨ NetworkSystem(ns, bp))) → F(Circumvent(n, ss) ∨ Circumvent(n, ns))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀d∀s∀i∀l (DataScientist(d) ∨ SoftwareDeveloper(s) ∨ ITConsultant(i) ∧ UnreasonableLoad(l) ∧ SystemOwningEntity(b) ∧ OnSystemsOrFacilities(l, b) ∧ (ObtainingOutputInAManner(d) ∨ EngagingInConductThatMayLeadToSuchASituation(d))) → F(Imposes(d, l))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀p∀i∀e (SalesManager(s) ∨ ProductMarketer(p) ∨ IndependentContractor(i) ∧ ErnieBotService(e) ∧ ((WithoutAuthorizationOfBaidu(s) ∨ IllegallyResellingService(s)) ∧ (ExternallyProvidingErnieBotService(s) ∨ UsingErnieBotServiceForCommercialPurpose(s))) → F(Reselling(s, e))",
+        "OriginalClause": ""
+    }
+]
+```

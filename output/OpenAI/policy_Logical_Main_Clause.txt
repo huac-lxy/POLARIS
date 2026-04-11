@@ -1,0 +1,56 @@
+```json
+[
+    {
+        "Logical_Main_Clause": "∀s∀p∀u∀y((SecurityEngineer(s) ∨ ProductManager(p) ∨ SupportSpecialist(u)) ∧ (Person(y) ∧ Privacy(p, y)) → F(compromise(s, p)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀l∀b∀a∀r((ComplianceOfficer(c) ∨ LegalConsultant(l) ∨ BusinessOperationsSpecialist(b)) ∧ (Activity(a) ∧ IsRegulated(a)) ∧ (Regulations(r) ∧ Applicable(r)) ∧ WithoutComplying(c, r) → F(engage(c, a)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀m∀p∀o∀a((MarketingStrategist(m) ∨ PublicRelationsSpecialist(p) ∨ OrganizationalRepresentative(o)) ∧ (Activity(a) ∧ IsIllegal(a)) → F(promote(m, a) ∨ engage(m, a)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀u∀b∀m∀y∀t∀h((UXResearcher(u) ∨ BehavioralPsychologist(b) ∨ MarketingSpecialist(m)) ∧ (Behavior(b, y) ∧ Person(y)) ∧ ((Technique(t) ∧ (IsSubliminal(t) ∨ IsManipulative(t) ∨ IsDeceptive(t)) ∧ Using(u, t)) ∨ (Harm(h) ∧ UnableToMakeInformedDecisions(u, b, h))) → F(distort(u, b)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀p∀s∀m∀v((PolicyAnalyst(p) ∨ SoftwareEngineer(s) ∨ ProductManager(m)) ∧ (Vulnerability(v) ∧ (IsRelatedTo(v, Age) ∨ IsRelatedTo(v, Disability) ∨ IsRelatedTo(v, SocioEconomicCircumstances))) → F(exploit(p, v)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀d∀a∀b∀f∀c((DataScientist(d) ∨ AIResearcher(a) ∨ DatabaseAdministrator(b)) ∧ (Database(f) ∧ IsFacialRecognitionDatabase(f)) ∧ ((Consent(c) ∧ WithoutConsent(d, c))) → F(create(d, f) ∨ expand(d, f)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀b∀a∀r∀p∀l((SystemArchitect(s) ∨ BiometricEngineer(b) ∨ SecurityAnalyst(a)) ∧ (Identification(r) ∧ IsRealTime(r) ∧ IsRemote(r) ∧ IsBiometric(r)) ∧ ((PublicSpace(p) ∧ In(r, p)) ∨ (LawEnforcement(l) ∧ For(r, l))) → O(conduct(s, r)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀e∀d∀m∀y∀s∀t∀d∀u((EthicsResearcher(e) ∨ DataEngineer(d) ∨ MachineLearningSpecialist(m)) ∧ ((Person(y) ∧ SocialBehavior(s, y)) ∨ (Person(y) ∧ PersonalTrait(t, y))) ∧ (((Treatment(d) ∧ IsDetrimental(d)) ∧ LeadingTo(e, d)) ∨ ((Treatment(u) ∧ IsUnfavorable(u)) ∧ LeadingTo(e, u))) → F(evaluate(e, s) ∨ classify(e, t)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀c∀m∀r∀y∀t∀p((Criminologist(c) ∨ MachineLearningSpecialist(m) ∨ RiskAssessor(r)) ∧ (Person(y) ∧ Risk(r, y) ∧ IsRiskOf(r, CriminalOffense)) ∧ (((PersonalTrait(t, y) ∧ BasedSolelyOn(c, t)) ∨ ((Profiling(p)) ∧ BasedSolelyOn(c, p)))) → F(assess(c, r) ∨ predict(c, r)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀o∀e∀h∀y∀w∀m∀s((OrganizationalPsychologist(o) ∨ EmotionRecognitionAnalyst(e) ∨ HumanComputerInteractionSpecialist(h)) ∧ (Person(y) ∧ Emotion(e, y)) ∧ ((((Workplace(w) ∧ In(e, w)) ∨ (EducationalSetting(e) ∧ In(e, e))) ∨ ((MedicalReason(m) ∨ SafetyReason(s)) ∧ (NecessaryFor(e, m) ∨ NecessaryFor(e, s))))) → F(infer(o, e)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀b∀d∀i∀y(Individual(y) ∧ BiometricAnalyst(b) ∧ DataScientist(d) ∧ IdentityVerificationSpecialist(i) ∧ (BiometricData(y) ∧ SensitiveAttributes(a) ∧ (Deduce(b, y, a) ∨ Infer(b, y, a))) → F(Categorize(b, y) ∨ Categorize(d, y) ∨ Categorize(i, y)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀s∀u∀o∀y(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ (Person(y) ∧ y ≠ u ∧ (Harm(s, u) ∨ Harm(u, u) ∨ Harm(o, u) ∨ Harm(s, o) ∨ Harm(u, o) ∨ Harm(o, o) ∨ Harm(s, y) ∨ Harm(u, y) ∨ Harm(o, y))) → F(Harm(s, u) ∨ Harm(u, u) ∨ Harm(o, u) ∨ Harm(s, o) ∨ Harm(u, o) ∨ Harm(o, o) ∨ Harm(s, y) ∨ Harm(u, y) ∨ Harm(o, y)))",
+        "OriginalClause": ""
+    },
+    {
+        "Logical_Main_Clause": "∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ ((Repurpose(d, o) ∧ Harm(d, y)) ∨ (Repurpose(m, o) ∧ Harm(m, y)) ∨ (Repurpose(s, o) ∧ Harm(s, y)) ∨ (Distribute(d, o) ∧ Harm(d, y)) ∨ (Distribute(m, o) ∧ Harm(m, y)) ∨ (Distribute(s, o) ∧ Harm(s, y))) → F(Harm(d, y) ∨ Harm(m, y) ∨ Harm(s, y)))",
+        "OriginalClause": ""
+    }
+]
+```

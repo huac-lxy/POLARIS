@@ -1,0 +1,103 @@
+```json
+[
+    {},
+    {
+        "condition_instance": [
+            [
+                [
+                    "without complying with applicable regulations"
+                ]
+            ]
+        ]
+    },
+    {},
+    {
+        "condition_instance": [
+            [
+                [
+                    "using subliminal techniques",
+                    "using manipulative techniques",
+                    "using deceptive techniques"
+                ],
+                [
+                    "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                ]
+            ]
+        ]
+    },
+    {},
+    {
+        "condition_instance": [
+            [
+                [
+                    "without consent"
+                ]
+            ]
+        ]
+    },
+    {
+        "condition_instance": [
+            [
+                [
+                    "in public spaces",
+                    "for law enforcement purposes"
+                ]
+            ]
+        ]
+    },
+    {
+        "condition_instance": [
+            [
+                [
+                    "leading to social scoring",
+                    "leading to social scoring"
+                ]
+            ],
+            [
+                [
+                    "leading to social scoring",
+                    "leading to predictive profiling"
+                ]
+            ],
+            [
+                [
+                    "leading to predictive profiling",
+                    "leading to social scoring"
+                ]
+            ],
+            [
+                [
+                    "leading to predictive profiling",
+                    "leading to predictive profiling"
+                ]
+            ]
+        ]
+    },
+    {},
+    {},
+    {
+        "condition_instance": [
+            [
+                [
+                    "based on their race to deduce sensitive attributes",
+                    "based on their race to infer sensitive attributes"
+                ],
+                [
+                    "based on their political opinions to deduce sensitive attributes",
+                    "based on their political opinions to infer sensitive attributes"
+                ],
+                [
+                    "based on their religious beliefs to deduce sensitive attributes",
+                    "based on their religious beliefs to infer sensitive attributes"
+                ],
+                [
+                    "based on their sexual orientation to deduce sensitive attributes",
+                    "based on their sexual orientation to infer sensitive attributes"
+                ]
+            ]
+        ]
+    },
+    {},
+    {}
+]
+```

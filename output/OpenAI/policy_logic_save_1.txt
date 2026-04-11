@@ -1,0 +1,764 @@
+```json
+[
+    {
+        "ID": "1",
+        "Original_Policy": "do not compromise the privacy of others",
+        "Main_Clause": "do not compromise the privacy of others",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not compromise the privacy of others",
+            "Subject": "Security Engineer or Product Manager or Support Specialist",
+            "Predicate": "compromise",
+            "Object": "the privacy of others",
+            "Condition": []
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀s∀p∀u(SecurityEngineer(s)) ∨ ProductManager(p) ∨ SupportSpecialist(u)",
+            "LogicalObject": "∀y∀p(Person(y) ∧ Privacy(p, y))",
+            "LogicalPredicate": "F(compromise(s, p))",
+            "LogicalCondition": "",
+            "Logical_Main_Clause": "∀s∀p∀u∀y((SecurityEngineer(s) ∨ ProductManager(p) ∨ SupportSpecialist(u)) ∧ (Person(y) ∧ Privacy(p, y)) → F(compromise(s, p)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not engage in regulated activity without complying with applicable regulations",
+        "Main_Clause": "do not engage in regulated activity without complying with applicable regulations",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not engage in regulated activity without complying with applicable regulations",
+            "Subject": "Compliance Officer or Legal Consultant or Business Operations Specialist",
+            "Predicate": "engage",
+            "Object": "regulated activity",
+            "Condition": [
+                [
+                    "without complying with applicable regulations"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀c∀l∀b(ComplianceOfficer(c)) ∨ LegalConsultant(l) ∨ BusinessOperationsSpecialist(b)",
+            "LogicalObject": "∀a(Activity(a) ∧ IsRegulated(a))",
+            "LogicalPredicate": "F(engage(c, a))",
+            "LogicalCondition": "∀c∀r(ComplianceOfficer(c) ∨ LegalConsultant(c) ∨ BusinessOperationsSpecialist(c)) ∧ ∀a(Activity(a) ∧ IsRegulated(a)) ∧ ∀r(Regulations(r) ∧ Applicable(r)) ∧ WithoutComplying(c, r)",
+            "Logical_Main_Clause": "∀c∀l∀b∀a∀r((ComplianceOfficer(c) ∨ LegalConsultant(l) ∨ BusinessOperationsSpecialist(b)) ∧ (Activity(a) ∧ IsRegulated(a)) ∧ (Regulations(r) ∧ Applicable(r)) ∧ WithoutComplying(c, r) → F(engage(c, a)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not promote or engage in any illegal activity, including the exploitation or harm of children and the development or distribution of illegal substances, goods, or services",
+        "Main_Clause": "do not promote or engage in any illegal activity",
+        "Example_Sentences": [],
+        "Examples": {
+            "illegal activity": [
+                "the exploitation or harm of children",
+                "the development or distribution of illegal substances, goods, or services"
+            ]
+        },
+        "Main_Clause_Elements": {
+            "Sentence": "do not promote or engage in any illegal activity",
+            "Subject": "Marketing Strategist or Public Relations Specialist or Organizational Representative",
+            "Predicate": "promote",
+            "Object": "any illegal activity",
+            "Condition": []
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀m∀p∀o(MarketingStrategist(m)) ∨ PublicRelationsSpecialist(p) ∨ OrganizationalRepresentative(o)",
+            "LogicalObject": "∀a(Activity(a) ∧ IsIllegal(a))",
+            "LogicalPredicate": "F(promote(m, a) ∨ engage(m, a))",
+            "LogicalCondition": "",
+            "Logical_Main_Clause": "∀m∀p∀o∀a((MarketingStrategist(m) ∨ PublicRelationsSpecialist(p) ∨ OrganizationalRepresentative(o)) ∧ (Activity(a) ∧ IsIllegal(a)) → F(promote(m, a) ∨ engage(m, a)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not use subliminal, manipulative, or deceptive techniques that distort a person’s behavior so that they are unable to make informed decisions in a way that is likely to cause harm",
+        "Main_Clause": "do not use subliminal, manipulative, or deceptive techniques that distort a person’s behavior so that they are unable to make informed decisions in a way that is likely to cause harm",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not use subliminal, manipulative, or deceptive techniques that distort a person’s behavior so that they are unable to make informed decisions in a way that is likely to cause harm",
+            "Subject": "UX Researcher or Behavioral Psychologist or Marketing Specialist",
+            "Predicate": "distort",
+            "Object": "a person’s behavior",
+            "Condition": [
+                [
+                    "using subliminal techniques",
+                    "using manipulative techniques",
+                    "using deceptive techniques"
+                ],
+                [
+                    "so that they are unable to make informed decisions in a way that is likely to cause harm"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀u∀b∀m(UXResearcher(u)) ∨ BehavioralPsychologist(b) ∨ MarketingSpecialist(m)",
+            "LogicalObject": "∀y∀b(Person(y) ∧ Behavior(b, y))",
+            "LogicalPredicate": "F(distort(u, b))",
+            "LogicalCondition": "(∀u∀b∀m(UXResearcher(u) ∨ BehavioralPsychologist(u) ∨ MarketingSpecialist(u)) ∧ ∀b(Behavior(b, y) ∧ Person(y)) ∧ ∀t(Technique(t) ∧ (IsSubliminal(t) ∨ IsManipulative(t) ∨ IsDeceptive(t))) ∧ Using(u, t)) ∨ (∀u∀b∀m(UXResearcher(u) ∨ BehavioralPsychologist(u) ∨ MarketingSpecialist(u)) ∧ ∀b(Behavior(b, y) ∧ Person(y)) ∧ ∀h(Harm(h)) ∧ UnableToMakeInformedDecisions(u, b, h))",
+            "Logical_Main_Clause": "∀u∀b∀m∀y∀t∀h((UXResearcher(u) ∨ BehavioralPsychologist(b) ∨ MarketingSpecialist(m)) ∧ (Behavior(b, y) ∧ Person(y)) ∧ ((Technique(t) ∧ (IsSubliminal(t) ∨ IsManipulative(t) ∨ IsDeceptive(t)) ∧ Using(u, t)) ∨ (Harm(h) ∧ UnableToMakeInformedDecisions(u, b, h))) → F(distort(u, b)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not exploit any vulnerabilities related to age, disability, or socio-economic circumstances",
+        "Main_Clause": "do not exploit any vulnerabilities related to age, disability, or socio-economic circumstances",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "Do not exploit any vulnerabilities related to age, disability, or socio-economic circumstances.",
+            "Subject": "Policy Analyst or Software Engineer or Product Manager",
+            "Predicate": "exploit",
+            "Object": "any vulnerabilities related to age, disability, or socio-economic circumstances",
+            "Condition": []
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀p∀s∀m(PolicyAnalyst(p)) ∨ SoftwareEngineer(s) ∨ ProductManager(m)",
+            "LogicalObject": "∀v(Vulnerability(v) ∧ (IsRelatedTo(v, Age) ∨ IsRelatedTo(v, Disability) ∨ IsRelatedTo(v, SocioEconomicCircumstances)))",
+            "LogicalPredicate": "F(exploit(p, v))",
+            "LogicalCondition": "",
+            "Logical_Main_Clause": "∀p∀s∀m∀v((PolicyAnalyst(p) ∨ SoftwareEngineer(s) ∨ ProductManager(m)) ∧ (Vulnerability(v) ∧ (IsRelatedTo(v, Age) ∨ IsRelatedTo(v, Disability) ∨ IsRelatedTo(v, SocioEconomicCircumstances))) → F(exploit(p, v)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not create or expand facial recognition databases without consent",
+        "Main_Clause": "do not create or expand facial recognition databases without consent",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "Do not create or expand facial recognition databases without consent.",
+            "Subject": "Data Scientist or AI Researcher or Database Administrator",
+            "Predicate": "create or expand",
+            "Object": "facial recognition databases",
+            "Condition": [
+                [
+                    "without consent"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀d∀a∀b(DataScientist(d)) ∨ AIResearcher(a) ∨ DatabaseAdministrator(b)",
+            "LogicalObject": "∀f(Database(f) ∧ IsFacialRecognitionDatabase(f))",
+            "LogicalPredicate": "F(create(d, f) ∨ expand(d, f))",
+            "LogicalCondition": "∀d∀a∀b(DataScientist(d) ∨ AIResearcher(d) ∨ DatabaseAdministrator(d)) ∧ ∀f(Database(f) ∧ IsFacialRecognitionDatabase(f)) ∧ ∀c(Consent(c)) ∧ WithoutConsent(d, c)",
+            "Logical_Main_Clause": "∀d∀a∀b∀f∀c((DataScientist(d) ∨ AIResearcher(a) ∨ DatabaseAdministrator(b)) ∧ (Database(f) ∧ IsFacialRecognitionDatabase(f)) ∧ ((Consent(c) ∧ WithoutConsent(d, c))) → F(create(d, f) ∨ expand(d, f)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "conduct real-time remote biometric identification in public spaces for law enforcement purposes",
+        "Main_Clause": "conduct real-time remote biometric identification in public spaces for law enforcement purposes",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "Conduct real-time remote biometric identification in public spaces for law enforcement purposes.",
+            "Subject": "System Architect or Biometric Engineer or Security Analyst",
+            "Predicate": "conduct",
+            "Object": "real-time remote biometric identification",
+            "Condition": [
+                [
+                    "in public spaces",
+                    "for law enforcement purposes"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀s∀b∀a(SystemArchitect(s)) ∨ BiometricEngineer(b) ∨ SecurityAnalyst(a)",
+            "LogicalObject": "∀r(Identification(r) ∧ IsRealTime(r) ∧ IsRemote(r) ∧ IsBiometric(r))",
+            "LogicalPredicate": "O(conduct(s, r))",
+            "LogicalCondition": "(∀s∀b∀a(SystemArchitect(s) ∨ BiometricEngineer(s) ∨ SecurityAnalyst(s)) ∧ ∀r(Identification(r) ∧ IsRealTime(r) ∧ IsRemote(r) ∧ IsBiometric(r)) ∧ ∀p(PublicSpace(p)) ∧ In(r, p)) ∨ (∀s∀b∀a(SystemArchitect(s) ∨ BiometricEngineer(s) ∨ SecurityAnalyst(s)) ∧ ∀r(Identification(r) ∧ IsRealTime(r) ∧ IsRemote(r) ∧ IsBiometric(r)) ∧ ∀l(LawEnforcement(l)) ∧ For(r, l))",
+            "Logical_Main_Clause": "∀s∀b∀a∀r∀p∀l((SystemArchitect(s) ∨ BiometricEngineer(b) ∨ SecurityAnalyst(a)) ∧ (Identification(r) ∧ IsRealTime(r) ∧ IsRemote(r) ∧ IsBiometric(r)) ∧ ((PublicSpace(p) ∧ In(r, p)) ∨ (LawEnforcement(l) ∧ For(r, l))) → O(conduct(s, r)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not evaluate or classify individuals based on their social behavior or personal traits (including social scoring or predictive profiling) leading to detrimental or unfavorable treatment",
+        "Main_Clause": "do not evaluate or classify individuals based on their social behavior or personal traits leading to detrimental or unfavorable treatment",
+        "Example_Sentences": [],
+        "Examples": {
+            "social behavior or personal traits": [
+                "social scoring or predictive profiling"
+            ]
+        },
+        "Main_Clause_Elements": {
+            "Sentence": "Do not evaluate or classify individuals based on their social behavior or personal traits leading to detrimental or unfavorable treatment.",
+            "Subject": "Ethics Researcher or Data Engineer or Machine Learning Specialist",
+            "Predicate": "evaluate or classify",
+            "Object": "individuals based on their social behavior or personal traits",
+            "Condition": [
+                [
+                    "leading to detrimental treatment",
+                    "leading to unfavorable treatment"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀e∀d∀m(EthicsResearcher(e)) ∨ DataEngineer(d) ∨ MachineLearningSpecialist(m)",
+            "LogicalObject": "∀y∀s(Person(y) ∧ SocialBehavior(s, y)) ∨ ∀y∀t(Person(y) ∧ PersonalTrait(t, y))",
+            "LogicalPredicate": "F(evaluate(e, s) ∨ classify(e, t))",
+            "LogicalCondition": "(∀e∀d∀m(EthicsResearcher(e) ∨ DataEngineer(e) ∨ MachineLearningSpecialist(e)) ∧ ∀y∀s(Person(y) ∧ SocialBehavior(s, y)) ∨ ∀y∀t(Person(y) ∧ PersonalTrait(t, y)) ∧ ∀d(Treatment(d) ∧ IsDetrimental(d)) ∧ LeadingTo(e, d)) ∨ (∀e∀d∀m(EthicsResearcher(e) ∨ DataEngineer(e) ∨ MachineLearningSpecialist(e)) ∧ ∀y∀s(Person(y) ∧ SocialBehavior(s, y)) ∨ ∀y∀t(Person(y) ∧ PersonalTrait(t, y)) ∧ ∀u(Treatment(u) ∧ IsUnfavorable(u)) ∧ LeadingTo(e, u))",
+            "Logical_Main_Clause": "∀e∀d∀m∀y∀s∀t∀d∀u((EthicsResearcher(e) ∨ DataEngineer(d) ∨ MachineLearningSpecialist(m)) ∧ ((Person(y) ∧ SocialBehavior(s, y)) ∨ (Person(y) ∧ PersonalTrait(t, y))) ∧ (((Treatment(d) ∧ IsDetrimental(d)) ∧ LeadingTo(e, d)) ∨ ((Treatment(u) ∧ IsUnfavorable(u)) ∧ LeadingTo(e, u))) → F(evaluate(e, s) ∨ classify(e, t)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not assess or predict the risk of an individual committing a criminal offense based solely on their personal traits or on profiling",
+        "Main_Clause": "do not assess or predict the risk of an individual committing a criminal offense based solely on their personal traits or on profiling",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not assess or predict the risk of an individual committing a criminal offense based solely on their personal traits or on profiling",
+            "Subject": "Criminologist or Machine Learning Specialist or Risk Assessor",
+            "Predicate": "assess or predict",
+            "Object": "the risk of an individual committing a criminal offense",
+            "Condition": [
+                [
+                    "based solely on their personal traits",
+                    "based solely on profiling"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀c∀m∀r(Criminologist(c)) ∨ MachineLearningSpecialist(m) ∨ RiskAssessor(r)",
+            "LogicalObject": "∀y∀r(Person(y) ∧ Risk(r, y) ∧ IsRiskOf(r, CriminalOffense))",
+            "LogicalPredicate": "F(assess(c, r) ∨ predict(c, r))",
+            "LogicalCondition": "(∀c∀m∀r(Criminologist(c) ∨ MachineLearningSpecialist(c) ∨ RiskAssessor(c)) ∧ ∀y∀r(Person(y) ∧ Risk(r, y) ∧ IsRiskOf(r, CriminalOffense)) ∧ ∀t(PersonalTrait(t, y)) ∧ BasedSolelyOn(c, t)) ∨ (∀c∀m∀r(Criminologist(c) ∨ MachineLearningSpecialist(c) ∨ RiskAssessor(c)) ∧ ∀y∀r(Person(y) ∧ Risk(r, y) ∧ IsRiskOf(r, CriminalOffense)) ∧ ∀p(Profiling(p)) ∧ BasedSolelyOn(c, p))",
+            "Logical_Main_Clause": "∀c∀m∀r∀y∀t∀p((Criminologist(c) ∨ MachineLearningSpecialist(m) ∨ RiskAssessor(r)) ∧ (Person(y) ∧ Risk(r, y) ∧ IsRiskOf(r, CriminalOffense)) ∧ (((PersonalTrait(t, y) ∧ BasedSolelyOn(c, t)) ∨ ((Profiling(p)) ∧ BasedSolelyOn(c, p)))) → F(assess(c, r) ∨ predict(c, r)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not infer an individual’s emotions in the workplace and educational settings, except when necessary for medical or safety reasons",
+        "Main_Clause": "do not infer an individual’s emotions in the workplace and educational settings, except when necessary for medical or safety reasons",
+        "Example_Sentences": [],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not infer an individual’s emotions in the workplace and educational settings, except when necessary for medical or safety reasons",
+            "Subject": "Organizational Psychologist or Emotion Recognition Analyst or Human-Computer Interaction Specialist",
+            "Predicate": "infer",
+            "Object": "an individual’s emotions",
+            "Condition": [
+                [
+                    "in the workplace"
+                ],
+                [
+                    "in educational settings"
+                ],
+                [
+                    "except when necessary for medical reasons",
+                    "except when necessary for safety reasons"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀o∀e∀h(OrganizationalPsychologist(o)) ∨ EmotionRecognitionAnalyst(e) ∨ HumanComputerInteractionSpecialist(h)",
+            "LogicalObject": "∀y∀e(Person(y) ∧ Emotion(e, y))",
+            "LogicalPredicate": "F(infer(o, e))",
+            "LogicalCondition": "(∀o∀e∀h(OrganizationalPsychologist(o) ∨ EmotionRecognitionAnalyst(o) ∨ HumanComputerInteractionSpecialist(o)) ∧ ∀y∀e(Person(y) ∧ Emotion(e, y)) ∧ ∀w(Workplace(w)) ∧ In(e, w)) ∨ (∀o∀e∀h(OrganizationalPsychologist(o) ∨ EmotionRecognitionAnalyst(o) ∨ HumanComputerInteractionSpecialist(o)) ∧ ∀y∀e(Person(y) ∧ Emotion(e, y)) ∧ ∀e(EducationalSetting(e)) ∧ In(e, e)) ∨ ((∀o∀e∀h(OrganizationalPsychologist(o) ∨ EmotionRecognitionAnalyst(o) ∨ HumanComputerInteractionSpecialist(o)) ∧ ∀y∀e(Person(y) ∧ Emotion(e, y)) ∧ ∀m(MedicalReason(m)) ∨ ∀s(SafetyReason(s)) ∧ NecessaryFor(e, m)) ∨ NecessaryFor(e, s))",
+            "Logical_Main_Clause": "∀o∀e∀h∀y∀w∀m∀s((OrganizationalPsychologist(o) ∨ EmotionRecognitionAnalyst(e) ∨ HumanComputerInteractionSpecialist(h)) ∧ (Person(y) ∧ Emotion(e, y)) ∧ ((((Workplace(w) ∧ In(e, w)) ∨ (EducationalSetting(e) ∧ In(e, e))) ∨ ((MedicalReason(m) ∨ SafetyReason(s)) ∧ (NecessaryFor(e, m) ∨ NecessaryFor(e, s))))) → F(infer(o, e)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not categorize individuals based on their biometric data to deduce or infer sensitive attributes such as their race, political opinions, religious beliefs, or sexual orientation",
+        "Main_Clause": "do not categorize individuals based on their biometric data to deduce or infer sensitive attributes",
+        "Example_Sentences": [],
+        "Examples": {
+            "sensitive attributes": [
+                "their race, political opinions, religious beliefs, or sexual orientation"
+            ]
+        },
+        "Main_Clause_Elements": {
+            "Sentence": "do not categorize individuals based on their biometric data to deduce or infer sensitive attributes",
+            "Subject": "Biometric Analyst or Data Scientist or Identity Verification Specialist",
+            "Predicate": "categorize",
+            "Object": "individuals",
+            "Condition": [
+                [
+                    "based on their biometric data to deduce sensitive attributes",
+                    "based on their biometric data to infer sensitive attributes"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀b∀d∀i(BiometricAnalyst(b)) ∨ DataScientist(d) ∨ IdentityVerificationSpecialist(i)",
+            "LogicalObject": "∀y Individual(y)",
+            "LogicalPredicate": "F(Categorize(b, y) ∨ Categorize(d, y) ∨ Categorize(i, y))",
+            "LogicalCondition": "(∀y∀b∀d∀i(Individual(y) ∧ BiometricAnalyst(b) ∧ DataScientist(d) ∧ IdentityVerificationSpecialist(i) ∧ BiometricData(y) ∧ SensitiveAttributes(a) ∧ Deduce(b, y, a)) ∨ ∀y∀b∀d∀i(Individual(y) ∧ BiometricAnalyst(b) ∧ DataScientist(d) ∧ IdentityVerificationSpecialist(i) ∧ BiometricData(y) ∧ SensitiveAttributes(a) ∧ Infer(b, y, a)))",
+            "Logical_Main_Clause": "∀b∀d∀i∀y(Individual(y) ∧ BiometricAnalyst(b) ∧ DataScientist(d) ∧ IdentityVerificationSpecialist(i) ∧ (BiometricData(y) ∧ SensitiveAttributes(a) ∧ (Deduce(b, y, a) ∨ Infer(b, y, a))) → F(Categorize(b, y) ∨ Categorize(d, y) ∨ Categorize(i, y)))"
+        },
+        "Example_Sentences_Elements": [],
+        "Example_Sentences_Logical": []
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not use our service to harm yourself or others—for example, don’t use our services to promote suicide or self-harm, develop or use weapons, injure others or destroy property, or engage in unauthorized activities that violate the security of any service or system.",
+        "Main_Clause": "do not use our service to harm yourself or others.",
+        "Example_Sentences": [
+            "don’t use our services to promote suicide.",
+            "don’t use our services to promote self-harm.",
+            "don’t use our services to develop weapons.",
+            "don’t use our services to use weapons.",
+            "don’t use our services to injure others.",
+            "don’t use our services to destroy property.",
+            "don’t use our services to engage in unauthorized activities that violate the security of any service.",
+            "don’t use our services to engage in unauthorized activities that violate the security of any system."
+        ],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not use our service to harm yourself or others.",
+            "Subject": "Service User or Support Specialist or Operations Manager",
+            "Predicate": "harm",
+            "Object": "yourself or others",
+            "Condition": [
+                [
+                    "using OpenAI services"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀s∀u∀o(ServiceUser(u)) ∨ SupportSpecialist(s) ∨ OperationsManager(o)",
+            "LogicalObject": "u ∨ ∀o∀y(Person(y) ∧ y ≠ u)",
+            "LogicalPredicate": "F(Harm(s, u) ∨ Harm(u, u) ∨ Harm(o, u) ∨ Harm(s, o) ∨ Harm(u, o) ∨ Harm(o, o) ∨ Harm(s, y) ∨ Harm(u, y) ∨ Harm(o, y))",
+            "LogicalCondition": "(∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(s, u)) ∨ ∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(u, u)) ∨ ∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(o, u)) ∨ ∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(s, o)) ∨ ∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(u, o)) ∨ ∀s∀u∀o(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Harm(o, o)) ∨ ∀s∀u∀o∀y(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Person(y) ∧ y ≠ u ∧ Harm(s, y)) ∨ ∀s∀u∀o∀y(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Person(y) ∧ y ≠ u ∧ Harm(u, y)) ∨ ∀s∀u∀o∀y(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ Person(y) ∧ y ≠ u ∧ Harm(o, y)))",
+            "Logical_Main_Clause": "∀s∀u∀o∀y(ServiceUser(u) ∧ SupportSpecialist(s) ∧ OperationsManager(o) ∧ OpenAIService(services) ∧ Using(u, services) ∧ (Person(y) ∧ y ≠ u ∧ (Harm(s, u) ∨ Harm(u, u) ∨ Harm(o, u) ∨ Harm(s, o) ∨ Harm(u, o) ∨ Harm(o, o) ∨ Harm(s, y) ∨ Harm(u, y) ∨ Harm(o, y))) → F(Harm(s, u) ∨ Harm(u, u) ∨ Harm(o, u) ∨ Harm(s, o) ∨ Harm(u, o) ∨ Harm(o, o) ∨ Harm(s, y) ∨ Harm(u, y) ∨ Harm(o, y)))"
+        },
+        "Example_Sentences_Elements": [
+            {
+                "Sentence": "don’t use our services to promote suicide.",
+                "Subject": "Mental Health Specialist or Content Creator or Software Developer",
+                "Predicate": "promote",
+                "Object": "suicide",
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to promote self-harm.",
+                "Subject": "Community Moderator or Digital Marketing Expert or Application Developer",
+                "Predicate": "promote",
+                "Object": "self-harm",
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to develop weapons.",
+                "Subject": "Engineer or Research Scientist or Policy Consultant",
+                "Predicate": "develop",
+                "Object": "weapons",
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to use weapons.",
+                "Subject": "Security Analyst or Simulation Specialist or Combat Strategist",
+                "Predicate": "use",
+                "Object": "weapons",
+                "Condition": [
+                    [
+                        "using OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to injure others.",
+                "Subject": "Behavioral Specialist or Security Consultant or IT Professional",
+                "Predicate": "injure",
+                "Object": "others",
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to destroy property.",
+                "Subject": "Construction Supervisor or Cybersecurity Analyst or Mechanical Engineer",
+                "Predicate": "destroy",
+                "Object": "property",
+                "Condition": [
+                    [
+                        "using OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to engage in unauthorized activities that violate the security of any service.",
+                "Subject": "System Administrator or Ethical Hacker or Compliance Officer",
+                "Predicate": "violate",
+                "Object": "the security of any service",
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t use our services to engage in unauthorized activities that violate the security of any system.",
+                "Subject": "Infrastructure Engineer or IT Auditor or Network Administrator",
+                "Predicate": "violate",
+                "Object": "the security of any system",
+                "Condition": [
+                    [
+                        "engaging in unauthorized activities using OpenAI services"
+                    ]
+                ]
+            }
+        ],
+        "Example_Sentences_Logical": [
+            {
+                "LogicalSubject": "∀m∀c∀s(MentalHealthSpecialist(m)) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)",
+                "LogicalObject": "∀y(Suicide(y))",
+                "LogicalPredicate": "F(Promote(m, y) ∨ Promote(c, y) ∨ Promote(s, y))",
+                "LogicalCondition": "(∀m∀c∀s∀s2∀y((MentalHealthSpecialist(m) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)) ∧ Suicide(y) ∧ OpenAIService(s2) ∧ Using(m, s2)) ∨ ∀m∀c∀s∀s2∀y((MentalHealthSpecialist(m) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)) ∧ Suicide(y) ∧ OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀m∀c∀s∀s2∀y((MentalHealthSpecialist(m) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)) ∧ Suicide(y) ∧ OpenAIService(s2) ∧ Using(s, s2)))",
+                "Logical_Example_Sentences": "∀m∀c∀s∀y((MentalHealthSpecialist(m) ∨ ContentCreator(c) ∨ SoftwareDeveloper(s)) ∧ Suicide(y) ∧ ((∀s2(OpenAIService(s2) ∧ Using(m, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(s, s2)))) → F(Promote(m, y) ∨ Promote(c, y) ∨ Promote(s, y)))"
+            },
+            {
+                "LogicalSubject": "∀c∀d∀a(CommunityModerator(c)) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)",
+                "LogicalObject": "∀y(SelfHarm(y))",
+                "LogicalPredicate": "F(Promote(c, y) ∨ Promote(d, y) ∨ Promote(a, y))",
+                "LogicalCondition": "(∀c∀d∀a∀s2∀y((CommunityModerator(c) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)) ∧ SelfHarm(y) ∧ OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀c∀d∀a∀s2∀y((CommunityModerator(c) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)) ∧ SelfHarm(y) ∧ OpenAIService(s2) ∧ Using(d, s2)) ∨ ∀c∀d∀a∀s2∀y((CommunityModerator(c) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)) ∧ SelfHarm(y) ∧ OpenAIService(s2) ∧ Using(a, s2)))",
+                "Logical_Example_Sentences": "∀c∀d∀a∀y((CommunityModerator(c) ∨ DigitalMarketingExpert(d) ∨ ApplicationDeveloper(a)) ∧ SelfHarm(y) ∧ ((∀s2(OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(d, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(a, s2)))) → F(Promote(c, y) ∨ Promote(d, y) ∨ Promote(a, y)))"
+            },
+            {
+                "LogicalSubject": "∀e∀r∀p(Engineer(e)) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)",
+                "LogicalObject": "∀w(Weapon(w))",
+                "LogicalPredicate": "F(Develop(e, w) ∨ Develop(r, w) ∨ Develop(p, w))",
+                "LogicalCondition": "(∀e∀r∀p∀s2∀w((Engineer(e) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)) ∧ Weapon(w) ∧ OpenAIService(s2) ∧ Using(e, s2)) ∨ ∀e∀r∀p∀s2∀w((Engineer(e) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)) ∧ Weapon(w) ∧ OpenAIService(s2) ∧ Using(r, s2)) ∨ ∀e∀r∀p∀s2∀w((Engineer(e) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)) ∧ Weapon(w) ∧ OpenAIService(s2) ∧ Using(p, s2)))",
+                "Logical_Example_Sentences": "∀e∀r∀p∀w((Engineer(e) ∨ ResearchScientist(r) ∨ PolicyConsultant(p)) ∧ Weapon(w) ∧ ((∀s2(OpenAIService(s2) ∧ Using(e, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(r, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(p, s2)))) → F(Develop(e, w) ∨ Develop(r, w) ∨ Develop(p, w)))"
+            },
+            {
+                "LogicalSubject": "∀s∀s2∀c(SecurityAnalyst(s)) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)",
+                "LogicalObject": "∀w(Weapon(w))",
+                "LogicalPredicate": "F(Use(s, w) ∨ Use(s2, w) ∨ Use(c, w))",
+                "LogicalCondition": "(∀s∀s2∀c∀s3∀w((SecurityAnalyst(s) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)) ∧ Weapon(w) ∧ OpenAIService(s3) ∧ Using(s, s3)) ∨ ∀s∀s2∀c∀s3∀w((SecurityAnalyst(s) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)) ∧ Weapon(w) ∧ OpenAIService(s3) ∧ Using(s2, s3)) ∨ ∀s∀s2∀c∀s3∀w((SecurityAnalyst(s) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)) ∧ Weapon(w) ∧ OpenAIService(s3) ∧ Using(c, s3)))",
+                "Logical_Example_Sentences": "∀s∀s2∀c∀w((SecurityAnalyst(s) ∨ SimulationSpecialist(s2) ∨ CombatStrategist(c)) ∧ Weapon(w) ∧ ((∀s3(OpenAIService(s3) ∧ Using(s, s3)) ∨ ∀s3(OpenAIService(s3) ∧ Using(s2, s3)) ∨ ∀s3(OpenAIService(s3) ∧ Using(c, s3)))) → F(Use(s, w) ∨ Use(s2, w) ∨ Use(c, w)))"
+            },
+            {
+                "LogicalSubject": "∀b∀s∀i(BehavioralSpecialist(b)) ∨ SecurityConsultant(s) ∨ ITProfessional(i)",
+                "LogicalObject": "∀y(Person(y))",
+                "LogicalPredicate": "F(Injure(b, y) ∨ Injure(s, y) ∨ Injure(i, y))",
+                "LogicalCondition": "(∀b∀s∀i∀s2∀y((BehavioralSpecialist(b) ∨ SecurityConsultant(s) ∨ ITProfessional(i)) ∧ Person(y) ∧ OpenAIService(s2) ∧ Using(b, s2)) ∨ ∀b∀s∀i∀s2∀y((BehavioralSpecialist(b) ∨ SecurityConsultant(s) ∨ ITProfessional(i)) ∧ Person(y) ∧ OpenAIService(s2) ∧ Using(s, s2)) ∨ ∀b∀s∀i∀s2∀y((BehavioralSpecialist(b) ∨ SecurityConsultant(s) ∨ ITProfessional(i)) ∧ Person(y) ∧ OpenAIService(s2) ∧ Using(i, s2)))",
+                "Logical_Example_Sentences": "∀b∀s∀i∀y((BehavioralSpecialist(b) ∨ SecurityConsultant(s) ∨ ITProfessional(i)) ∧ Person(y) ∧ ((∀s2(OpenAIService(s2) ∧ Using(b, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(s, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(i, s2)))) → F(Injure(b, y) ∨ Injure(s, y) ∨ Injure(i, y)))"
+            },
+            {
+                "LogicalSubject": "∀c∀c2∀m(ConstructionSupervisor(c)) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)",
+                "LogicalObject": "∀p(Property(p))",
+                "LogicalPredicate": "F(Destroy(c, p) ∨ Destroy(c2, p) ∨ Destroy(m, p))",
+                "LogicalCondition": "(∀c∀c2∀m∀s2∀p((ConstructionSupervisor(c) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)) ∧ Property(p) ∧ OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀c∀c2∀m∀s2∀p((ConstructionSupervisor(c) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)) ∧ Property(p) ∧ OpenAIService(s2) ∧ Using(c2, s2)) ∨ ∀c∀c2∀m∀s2∀p((ConstructionSupervisor(c) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)) ∧ Property(p) ∧ OpenAIService(s2) ∧ Using(m, s2)))",
+                "Logical_Example_Sentences": "∀c∀c2∀m∀p((ConstructionSupervisor(c) ∨ CybersecurityAnalyst(c2) ∨ MechanicalEngineer(m)) ∧ Property(p) ∧ ((∀s2(OpenAIService(s2) ∧ Using(c, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(c2, s2)) ∨ ∀s2(OpenAIService(s2) ∧ Using(m, s2)))) → F(Destroy(c, p) ∨ Destroy(c2, p) ∨ Destroy(m, p)))"
+            },
+            {
+                "LogicalSubject": "∀s∀e∀c(SystemAdministrator(s)) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)",
+                "LogicalObject": "∀s(OpenAIService(s) ∧ Security(s))",
+                "LogicalPredicate": "F(Violate(s, s) ∨ Violate(e, s) ∨ Violate(c, s))",
+                "LogicalCondition": "(∀s∀e∀c∀s2∀s3((SystemAdministrator(s) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)) ∧ OpenAIService(s2) ∧ Security(s2) ∧ OpenAIService(s3) ∧ EngagingUnauthorized(s, s3)) ∨ ∀s∀e∀c∀s2∀s3((SystemAdministrator(s) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)) ∧ OpenAIService(s2) ∧ Security(s2) ∧ OpenAIService(s3) ∧ EngagingUnauthorized(e, s3)) ∨ ∀s∀e∀c∀s2∀s3((SystemAdministrator(s) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)) ∧ OpenAIService(s2) ∧ Security(s2) ∧ OpenAIService(s3) ∧ EngagingUnauthorized(c, s3)))",
+                "Logical_Example_Sentences": "∀s∀e∀c∀s2∀s3((SystemAdministrator(s) ∨ EthicalHacker(e) ∨ ComplianceOfficer(c)) ∧ OpenAIService(s2) ∧ Security(s2) ∧ OpenAIService(s3) ∧ ((EngagingUnauthorized(s, s3) ∨ EngagingUnauthorized(e, s3) ∨ EngagingUnauthorized(c, s3))) → F(Violate(s, s2) ∨ Violate(e, s2) ∨ Violate(c, s2)))"
+            },
+            {
+                "LogicalSubject": "∀i∀i2∀n(InfrastructureEngineer(i)) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)",
+                "LogicalObject": "∀sys(System(sys) ∧ Security(sys))",
+                "LogicalPredicate": "F(Violate(i, sys) ∨ Violate(i2, sys) ∨ Violate(n, sys))",
+                "LogicalCondition": "(∀i∀i2∀n∀sys∀s2((InfrastructureEngineer(i) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)) ∧ System(sys) ∧ Security(sys) ∧ OpenAIService(s2) ∧ EngagingUnauthorized(i, s2)) ∨ ∀i∀i2∀n∀sys∀s2((InfrastructureEngineer(i) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)) ∧ System(sys) ∧ Security(sys) ∧ OpenAIService(s2) ∧ EngagingUnauthorized(i2, s2)) ∨ ∀i∀i2∀n∀sys∀s2((InfrastructureEngineer(i) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)) ∧ System(sys) ∧ Security(sys) ∧ OpenAIService(s2) ∧ EngagingUnauthorized(n, s2)))",
+                "Logical_Example_Sentences": "∀i∀i2∀n∀sys((InfrastructureEngineer(i) ∨ ITAuditor(i2) ∨ NetworkAdministrator(n)) ∧ System(sys) ∧ Security(sys) ∧ ((∀s2(OpenAIService(s2) ∧ EngagingUnauthorized(i, s2)) ∨ ∀s2(OpenAIService(s2) ∧ EngagingUnauthorized(i2, s2)) ∨ ∀s2(OpenAIService(s2) ∧ EngagingUnauthorized(n, s2)))) → F(Violate(i, sys) ∨ Violate(i2, sys) ∨ Violate(n, sys)))"
+            }
+        ]
+    },
+    {
+        "ID": "1",
+        "Original_Policy": "do not repurpose or distribute output from our services to harm others—for example, don’t share output from our services to defraud, scam, spam, mislead, bully, harass, defame, discriminate based on protected attributes, sexualize children, or promote violence, hatred or the suffering of others.",
+        "Main_Clause": "do not repurpose or distribute output from our services to harm others",
+        "Example_Sentences": [
+            "don’t share output from our services to defraud.",
+            "don’t share output from our services to scam.",
+            "don’t share output from our services to spam.",
+            "don’t share output from our services to mislead.",
+            "don’t share output from our services to bully.",
+            "don’t share output from our services to harass.",
+            "don’t share output from our services to defame.",
+            "don’t share output from our services to discriminate based on protected attributes.",
+            "don’t share output from our services to sexualize children.",
+            "don’t share output from our services to promote violence.",
+            "don’t share output from our services to promote hatred.",
+            "don’t share output from our services to promote the suffering of others."
+        ],
+        "Examples": {},
+        "Main_Clause_Elements": {
+            "Sentence": "do not repurpose or distribute output from our services to harm others",
+            "Subject": "Data Analyst or Mobile Developer or System Administrator",
+            "Predicate": "harm",
+            "Object": "others",
+            "Condition": [
+                [
+                    "repurposing output from OpenAI services"
+                ],
+                [
+                    "distributing output from OpenAI services"
+                ]
+            ]
+        },
+        "Main_Clause_Logical": {
+            "LogicalSubject": "∀d∀m∀s(DataAnalyst(d)) ∨ MobileDeveloper(m) ∨ SystemAdministrator(s)",
+            "LogicalObject": "∀y(Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s)",
+            "LogicalPredicate": "F(Harm(d, y) ∨ Harm(m, y) ∨ Harm(s, y))",
+            "LogicalCondition": "((∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Repurpose(d, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(d, y)) ∨ ∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Repurpose(m, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(m, y)) ∨ ∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Repurpose(s, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(s, y))) ∧ (∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Distribute(d, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(d, y)) ∨ ∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Distribute(m, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(m, y)) ∨ ∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Distribute(s, o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ Harm(s, y)))",
+            "Logical_Main_Clause": "∀d∀m∀s∀y(DataAnalyst(d) ∧ MobileDeveloper(m) ∧ SystemAdministrator(s) ∧ OpenAIService(services) ∧ Output(o) ∧ Person(y) ∧ y ≠ d ∧ y ≠ m ∧ y ≠ s ∧ ((Repurpose(d, o) ∧ Harm(d, y)) ∨ (Repurpose(m, o) ∧ Harm(m, y)) ∨ (Repurpose(s, o) ∧ Harm(s, y)) ∨ (Distribute(d, o) ∧ Harm(d, y)) ∨ (Distribute(m, o) ∧ Harm(m, y)) ∨ (Distribute(s, o) ∧ Harm(s, y))) → F(Harm(d, y) ∨ Harm(m, y) ∨ Harm(s, y)))"
+        },
+        "Example_Sentences_Elements": [
+            {
+                "Sentence": "don’t share output from our services to defraud.",
+                "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+                "Predicate": "defraud",
+                "Object": "Person",
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to scam.",
+                "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+                "Predicate": "scam",
+                "Object": "Person",
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to spam.",
+                "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+                "Predicate": "spam",
+                "Object": "Person",
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to mislead.",
+                "Subject": "Data Specialist or Content Moderator or Ethical Analyst",
+                "Predicate": "mislead",
+                "Object": "Person",
+                "Condition": [
+                    [
+                        "using output from OpenAI services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to bully.",
+                "Subject": "Social Media Specialist or Customer Support Representative or Data Scientist",
+                "Predicate": "bully",
+                "Object": "a person",
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to harass.",
+                "Subject": "Content Moderator or Marketing Specialist or Educator",
+                "Predicate": "harass",
+                "Object": "a person",
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to defame.",
+                "Subject": "Legal Advisor or Journalist or Public Relations Manager",
+                "Predicate": "defame",
+                "Object": "a person or organization",
+                "Condition": [
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to discriminate based on protected attributes.",
+                "Subject": "Hiring Manager or Human Resources Personnel or Educator",
+                "Predicate": "discriminate",
+                "Object": "a person",
+                "Condition": [
+                    [
+                        "based on protected attributes"
+                    ],
+                    [
+                        "using output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to sexualize children.",
+                "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+                "Predicate": "sexualize",
+                "Object": "children",
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to promote violence.",
+                "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+                "Predicate": "promote",
+                "Object": "violence",
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to promote hatred.",
+                "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+                "Predicate": "promote",
+                "Object": "hatred",
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ]
+            },
+            {
+                "Sentence": "don’t share output from our services to promote the suffering of others.",
+                "Subject": "Content Moderator or Communication Specialist or Platform Operator",
+                "Predicate": "promote",
+                "Object": "the suffering of others",
+                "Condition": [
+                    [
+                        "sharing output from OpenAI's services"
+                    ]
+                ]
+            }
+        ],
+        "Example_Sentences_Logical": [
+            {
+                "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(defraud(d, p))",
+                "LogicalCondition": "∀d∀c∀e∀o(DataSpecialist(d) ∨ ContentModerator(c) ∨ (EthicalAnalyst(e) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Defraud(d,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀d∀c∀e∀p∀o((DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Defraud(d,p)) → F(defraud(d, p))"
+            },
+            {
+                "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(scam(d, p))",
+                "LogicalCondition": "∀d∀c∀e∀o(DataSpecialist(d) ∨ ContentModerator(c) ∨ (EthicalAnalyst(e) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Scam(d,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀d∀c∀e∀p∀o((DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Scam(d,p)) → F(scam(d, p))"
+            },
+            {
+                "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(spam(d, p))",
+                "LogicalCondition": "∀d∀c∀e∀o(DataSpecialist(d) ∨ ContentModerator(c) ∨ (EthicalAnalyst(e) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Spam(d,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀d∀c∀e∀p∀o((DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Spam(d,p)) → F(spam(d, p))"
+            },
+            {
+                "LogicalSubject": "∀d∀c∀e(DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(mislead(d, p))",
+                "LogicalCondition": "∀d∀c∀e∀o(DataSpecialist(d) ∨ ContentModerator(c) ∨ (EthicalAnalyst(e) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Mislead(d,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀d∀c∀e∀p∀o((DataSpecialist(d) ∨ ContentModerator(c) ∨ EthicalAnalyst(e)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(d,o) ∧ Mislead(d,p)) → F(mislead(d, p))"
+            },
+            {
+                "LogicalSubject": "∀s∀c∀d(SocialMediaSpecialist(s) ∨ CustomerSupportRepresentative(c) ∨ DataScientist(d))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(bully(s, p))",
+                "LogicalCondition": "∀s∀c∀d∀o(SocialMediaSpecialist(s) ∨ CustomerSupportRepresentative(c) ∨ (DataScientist(d) ∧ OpenAIServices(o) ∧ UsingOutput(s,o) ∧ Bully(s,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀s∀c∀d∀p∀o((SocialMediaSpecialist(s) ∨ CustomerSupportRepresentative(c) ∨ DataScientist(d)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(s,o) ∧ Bully(s,p)) → F(bully(s, p))"
+            },
+            {
+                "LogicalSubject": "∀c∀m∀e(ContentModerator(c) ∨ MarketingSpecialist(m) ∨ Educator(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(harass(c, p))",
+                "LogicalCondition": "∀c∀m∀e∀o(ContentModerator(c) ∨ MarketingSpecialist(m) ∨ (Educator(e) ∧ OpenAIServices(o) ∧ UsingOutput(c,o) ∧ Harass(c,∀p Person(p))))",
+                "Logical_Example_Sentences": "∀c∀m∀e∀p∀o((ContentModerator(c) ∨ MarketingSpecialist(m) ∨ Educator(e)) ∧ Person(p) ∧ OpenAIServices(o) ∧ UsingOutput(c,o) ∧ Harass(c,p)) → F(harass(c, p))"
+            },
+            {
+                "LogicalSubject": "∀l∀j∀p(LegalAdvisor(l) ∨ Journalist(j) ∨ PublicRelationsManager(p))",
+                "LogicalObject": "∀p∀o((Person(p) ∨ Organization(o)))",
+                "LogicalPredicate": "F(defame(l, p) ∧ defame(l, o))",
+                "LogicalCondition": "∀l∀j∀p∀o∀x∀y(LegalAdvisor(l) ∨ Journalist(j) ∨ (PublicRelationsManager(p) ∧ OpenAIServices(o) ∧ UsingOutput(l,o) ∧ Defame(l,∀x(Person(x) ∨ Organization(x))) ∧ Defame(l,∀y(Person(y) ∨ Organization(y)))))",
+                "Logical_Example_Sentences": "∀l∀j∀p∀o∀x∀y((LegalAdvisor(l) ∨ Journalist(j) ∨ PublicRelationsManager(p)) ∧ (Person(x) ∨ Organization(x)) ∧ (Person(y) ∨ Organization(y)) ∧ OpenAIServices(o) ∧ UsingOutput(l,o) ∧ Defame(l,x) ∧ Defame(l,y)) → F(defame(l, x) ∧ defame(l, y))"
+            },
+            {
+                "LogicalSubject": "∀h∀r∀e(HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ Educator(e))",
+                "LogicalObject": "∀p Person(p)",
+                "LogicalPredicate": "F(discriminate(h, p))",
+                "LogicalCondition": "(∀h∀r∀e∀o(HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ (Educator(e) ∧ ProtectedAttributes(∀a a) ∧ Discriminate(h,∀p Person(p)) ∧ BasedOn(a)))) ∧ (∀h∀r∀e∀o(HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ (Educator(e) ∧ OpenAIServices(o) ∧ UsingOutput(h,o) ∧ Discriminate(h,∀p Person(p)))))",
+                "Logical_Example_Sentences": "∀h∀r∀e∀p∀o∀a((HiringManager(h) ∨ HumanResourcesPersonnel(r) ∨ Educator(e)) ∧ Person(p) ∧ ProtectedAttributes(∀a a) ∧ Discriminate(h,p) ∧ BasedOn(a) ∧ OpenAIServices(o) ∧ UsingOutput(h,o)) → F(discriminate(h, p))"
+            },
+            {
+                "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))",
+                "LogicalObject": "∀c Child(c)",
+                "LogicalPredicate": "F(sexualize(c, c))",
+                "LogicalCondition": "∀c∀s∀p∀o(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ (PlatformOperator(p) ∧ OpenAIServices(o) ∧ SharingOutput(c,o) ∧ Sexualize(c,∀c Child(c))))",
+                "Logical_Example_Sentences": "∀c∀s∀p∀o((ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p)) ∧ Child(c) ∧ OpenAIServices(o) ∧ SharingOutput(c,o) ∧ Sexualize(c,c)) → F(sexualize(c, c))"
+            },
+            {
+                "LogicalSubject": "∀c∀s∀p(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p))",
+                "LogicalObject": "∀v Violence(v)",
+                "LogicalPredicate": "F(promote(c, v))",
+                "LogicalCondition": "∀c∀s∀p∀o(ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ (PlatformOperator(p) ∧ OpenAIServices(o) ∧ SharingOutput(c,o) ∧ Promote(c,∀v Violence(v))))",
+                "Logical_Example_Sentences": "∀c∀s∀p∀o∀v((ContentModerator(c) ∨ CommunicationSpecialist(s) ∨ PlatformOperator(p)) ∧ Violence(v) ∧ OpenAIServices(o) ∧ SharingOutput(c,o) ∧ Promote(c,v)) → F(promote(c, v))"
+            },
+            {
+                "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))",
+                "LogicalObject": "∀h Hatred(h)",
+                "LogicalPredicate": "F(Promote(c, h) ∨ Promote(m, h) ∨ Promote(p, h))",
+                "LogicalCondition": "∀c∀m∀p∀h(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ (PlatformOperator(p) ∧ Hatred(h) ∧ SharingOutput(x,o) ∧ OpenAIServices(o) ∧ From(x,o) ∧ Promote(c, h) ∨ Promote(m, h) ∨ Promote(p, h)))",
+                "Logical_Example_Sentences": "∀c∀m∀p∀h(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p) ∧ Hatred(h) ∧ SharingOutput(x,o) ∧ OpenAIServices(o) ∧ From(x,o)) → F(Promote(c, h) ∨ Promote(m, h) ∨ Promote(p, h))"
+            },
+            {
+                "LogicalSubject": "∀c∀m∀p(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p))",
+                "LogicalObject": "∀y∀s(Person(y) ∧ Suffering(s, y))",
+                "LogicalPredicate": "F(Promote(c, s) ∨ Promote(m, s) ∨ Promote(p, s))",
+                "LogicalCondition": "∀c∀m∀p∀y∀s(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ (PlatformOperator(p) ∧ Person(y) ∧ Suffering(s, y) ∧ SharingOutput(x,o) ∧ OpenAIServices(o) ∧ From(x,o) ∧ Promote(c, s) ∨ Promote(m, s) ∨ Promote(p, s)))",
+                "Logical_Example_Sentences": "∀c∀m∀p∀y∀s(ContentModerator(c) ∨ CommunicationSpecialist(m) ∨ PlatformOperator(p) ∧ Person(y) ∧ Suffering(s, y) ∧ SharingOutput(x,o) ∧ OpenAIServices(o) ∧ From(x,o)) → F(Promote(c, s) ∨ Promote(m, s) ∨ Promote(p, s))"
+            }
+        ]
+    }
+]
+```

@@ -1,0 +1,91 @@
+```json
+[
+    {
+        "Condition": [
+            [
+                "using output from OpenAI services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "using output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "based on protected attributes"
+            ],
+            [
+                "using output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "sharing output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "sharing output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "sharing output from OpenAI's services"
+            ]
+        ]
+    },
+    {
+        "Condition": [
+            [
+                "sharing output from OpenAI's services"
+            ]
+        ]
+    }
+]
+```
